@@ -1,0 +1,10 @@
+kpi_order,kpi,polarity,target,standard
+1,4-hour (all types),Higher,0.82,82% by March 2027 (Medium Term Planning Framework 2026/27); 95% constitutional standard
+2,4-hour (Type 1 ED),Higher,0.7,Local 2026/27 ambition for major EDs
+3,12-hour waits from arrival (Type 1),Lower,0.08,Year-on-year reduction; local ambition < 8%
+4,Mean ambulance handover (min),Lower,15.0,15-minute handover standard; 45-minute maximum
+5,Handovers over 45 min,Lower,0.0,Zero over 45 minutes (release-to-respond)
+6,G&A bed occupancy,Lower,0.92,92% (2023/24 planning guidance; RCEM recommends 85%)
+7,NCTR share of occupied beds,Lower,0.09,Local ambition (Kennet & Downs discharge plan)
+8,Discharges before noon,Higher,0.33,Local ambition: one in three before midday
+9,RTT within 18 weeks,Higher,0.7,65% by March 2026; national 70% for 2026/27; 92% standard

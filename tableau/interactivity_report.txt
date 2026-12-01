@@ -1,0 +1,41 @@
+## Overview
+## A&E Performance
+  quick filter Month  on 'A&E and handovers (month x department x hour)': AE 4-Hour, AE 4-Hour Type 1, AE Attendances, AE 12-Hour Waits, AE Admitted, AE Left Before Treatment, AE By Department, AE By Hour, AE 12-Hour Trend
+      not affected: AE Time Bands
+  quick filter Site   on 'A&E and handovers (month x department x hour)': AE 4-Hour, AE 4-Hour Type 1, AE Attendances, AE 12-Hour Waits, AE Admitted, AE Left Before Treatment, AE By Department, AE By Hour, AE 12-Hour Trend
+      not affected: AE Time Bands
+  quick filter Department on 'A&E and handovers (month x department x hour)': AE 4-Hour, AE 4-Hour Type 1, AE Attendances, AE 12-Hour Waits, AE Admitted, AE Left Before Treatment, AE By Department, AE By Hour, AE 12-Hour Trend
+      not affected: AE Time Bands
+  action AE By Department -> Department: AE 4-Hour, AE 4-Hour Type 1, AE Attendances, AE 12-Hour Waits, AE Admitted, AE Left Before Treatment, AE By Hour, AE 12-Hour Trend
+  action AE By Department -> Department: AE Time Bands
+## Ambulance Handovers
+  quick filter Month  on 'A&E and handovers (month x department x hour)': HO Ambulance Arrivals, HO Mean Handover, HO Within 15, HO Over 45, HO Over 60, HO Hours Lost, HO Trend, HO By Hour, HO Hours Lost Trend
+      not affected: HO Delay Bands
+  quick filter Site   on 'A&E and handovers (month x department x hour)': HO Ambulance Arrivals, HO Mean Handover, HO Within 15, HO Over 45, HO Over 60, HO Hours Lost, HO Trend, HO By Hour, HO Hours Lost Trend
+      not affected: HO Delay Bands
+  quick filter Department on 'A&E and handovers (month x department x hour)': HO Ambulance Arrivals, HO Mean Handover, HO Within 15, HO Over 45, HO Over 60, HO Hours Lost, HO Trend, HO By Hour, HO Hours Lost Trend
+      not affected: HO Delay Bands
+  action HO Trend -> Site: HO Ambulance Arrivals, HO Mean Handover, HO Within 15, HO Over 45, HO Over 60, HO Hours Lost, HO By Hour, HO Hours Lost Trend
+  action HO Trend -> Site: HO Delay Bands
+## Beds & Occupancy
+  quick filter Month  on 'Beds and occupancy (month x site)': BD Beds Available, BD Occupancy, BD Escalation, BD Long Stay, BD Emergency Admissions, BD Electives Cancelled, BD Occupancy Trend, BD Emergency Trend, BD Long Stay Trend
+      not affected: BD By Specialty
+  quick filter Site   on 'Beds and occupancy (month x site)': BD Beds Available, BD Occupancy, BD Escalation, BD Long Stay, BD Emergency Admissions, BD Electives Cancelled, BD Occupancy Trend, BD Emergency Trend, BD Long Stay Trend
+      not affected: BD By Specialty
+  action BD Occupancy Trend -> Site: BD Beds Available, BD Occupancy, BD Escalation, BD Long Stay, BD Emergency Admissions, BD Electives Cancelled, BD Emergency Trend, BD Long Stay Trend
+  action BD Occupancy Trend -> Site: BD By Specialty
+## Discharge & Length of Stay
+  quick filter Month  on 'Discharges (by discharge date)': DC Delay Days, DC Before Noon, DC Weekend Ratio, DC Emergency LOS, DC By Pathway, DC LOS By Specialty, DC By Weekday
+      not affected: DC NCTR, DC NCTR Share, DC NCTR Trend
+  quick filter Site   on 'Discharges (by discharge date)': DC Delay Days, DC Before Noon, DC Weekend Ratio, DC Emergency LOS, DC By Pathway, DC LOS By Specialty, DC By Weekday
+      not affected: DC NCTR, DC NCTR Share, DC NCTR Trend
+  quick filter Specialty on 'Discharges (by discharge date)': DC Delay Days, DC Before Noon, DC Weekend Ratio, DC Emergency LOS, DC By Pathway, DC LOS By Specialty, DC By Weekday
+      not affected: DC NCTR, DC NCTR Share, DC NCTR Trend
+  action DC LOS By Specialty -> Specialty: DC Delay Days, DC Before Noon, DC Weekend Ratio, DC Emergency LOS, DC By Pathway, DC By Weekday
+  action DC By Pathway -> Pathway: DC Delay Days, DC Before Noon, DC Weekend Ratio, DC Emergency LOS, DC LOS By Specialty, DC By Weekday
+## What-if & Planned Care
+  quick filter Month  on 'RTT waiting list': WI RTT List, WI RTT 18 Weeks, WI RTT 52 Weeks, WI RTT Trend, WI RTT By Specialty
+      not affected: WI 4-Hour Scenario, WI Occupancy Scenario, WI Hours Lost Scenario, WI 4-Hour Curve, WI Scenario Table
+  quick filter Treatment Function on 'RTT waiting list': WI RTT List, WI RTT 18 Weeks, WI RTT 52 Weeks, WI RTT Trend, WI RTT By Specialty
+      not affected: WI 4-Hour Scenario, WI Occupancy Scenario, WI Hours Lost Scenario, WI 4-Hour Curve, WI Scenario Table
+  action WI RTT By Specialty -> Treatment Function: WI RTT List, WI RTT 18 Weeks, WI RTT 52 Weeks, WI RTT Trend

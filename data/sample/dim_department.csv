@@ -1,0 +1,6 @@
+dept_id,dept_name,site_id,dept_type,opening_hours,dept_short,dept_type_order,dept_order
+TGH-ED,Thamesbrook General ED,TGH,Type 1 ED,24/7,TGH ED,1,1
+TGH-UTC,Thamesbrook General UTC,TGH,Type 3 UTC,08:00-24:00,TGH UTC,2,2
+LFH-ED,Lindenford ED,LFH,Type 1 ED,24/7,LFH ED,1,3
+LFH-UTC,Lindenford UTC,LFH,Type 3 UTC,08:00-22:00,LFH UTC,2,4
+FCH-UTC,Fernmoor UTC,FCH,Type 3 UTC,08:00-20:00,FCH UTC,2,5

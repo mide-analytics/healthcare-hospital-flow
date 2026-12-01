@@ -1,0 +1,501 @@
+date,site_id,specialty,ward_beds,occupied_beds,nctr_patients
+2024-04-01,TGH,Acute & General Medicine,70,63,17
+2024-04-01,TGH,Care of Older People,163,175,33
+2024-04-01,TGH,Respiratory,68,60,10
+2024-04-01,TGH,Cardiology,44,29,7
+2024-04-01,TGH,Gastroenterology,31,27,6
+2024-04-01,TGH,Stroke,39,43,7
+2024-04-01,TGH,General Surgery,49,42,16
+2024-04-01,TGH,Trauma & Orthopaedics,75,68,18
+2024-04-01,TGH,Urology,15,18,10
+2024-04-01,TGH,Paediatrics,8,13,2
+2024-04-02,TGH,Acute & General Medicine,70,57,10
+2024-04-02,TGH,Care of Older People,163,167,22
+2024-04-02,TGH,Respiratory,68,60,6
+2024-04-02,TGH,Cardiology,44,28,5
+2024-04-02,TGH,Gastroenterology,31,26,2
+2024-04-02,TGH,Stroke,39,38,6
+2024-04-02,TGH,General Surgery,49,48,9
+2024-04-02,TGH,Trauma & Orthopaedics,75,71,12
+2024-04-02,TGH,Urology,15,13,5
+2024-04-02,TGH,Paediatrics,8,11,0
+2024-04-03,TGH,Acute & General Medicine,70,49,10
+2024-04-03,TGH,Care of Older People,163,173,23
+2024-04-03,TGH,Respiratory,68,62,7
+2024-04-03,TGH,Cardiology,44,34,5
+2024-04-03,TGH,Gastroenterology,31,30,4
+2024-04-03,TGH,Stroke,39,35,5
+2024-04-03,TGH,General Surgery,49,59,8
+2024-04-03,TGH,Trauma & Orthopaedics,75,72,10
+2024-04-03,TGH,Urology,15,14,4
+2024-04-03,TGH,Paediatrics,8,6,0
+2024-04-04,TGH,Acute & General Medicine,70,50,9
+2024-04-04,TGH,Care of Older People,163,168,22
+2024-04-04,TGH,Respiratory,68,66,6
+2024-04-04,TGH,Cardiology,44,30,4
+2024-04-04,TGH,Gastroenterology,31,29,3
+2024-04-04,TGH,Stroke,39,40,5
+2024-04-04,TGH,General Surgery,49,73,8
+2024-04-04,TGH,Trauma & Orthopaedics,75,72,13
+2024-04-04,TGH,Urology,15,18,4
+2024-04-04,TGH,Paediatrics,8,11,0
+2024-04-05,TGH,Acute & General Medicine,70,52,8
+2024-04-05,TGH,Care of Older People,163,167,21
+2024-04-05,TGH,Respiratory,68,64,7
+2024-04-05,TGH,Cardiology,44,29,3
+2024-04-05,TGH,Gastroenterology,31,28,3
+2024-04-05,TGH,Stroke,39,39,4
+2024-04-05,TGH,General Surgery,49,68,10
+2024-04-05,TGH,Trauma & Orthopaedics,75,67,11
+2024-04-05,TGH,Urology,15,18,6
+2024-04-05,TGH,Paediatrics,8,14,0
+2024-04-06,TGH,Acute & General Medicine,70,58,5
+2024-04-06,TGH,Care of Older People,163,168,20
+2024-04-06,TGH,Respiratory,68,60,5
+2024-04-06,TGH,Cardiology,44,32,6
+2024-04-06,TGH,Gastroenterology,31,26,5
+2024-04-06,TGH,Stroke,39,39,5
+2024-04-06,TGH,General Surgery,49,67,11
+2024-04-06,TGH,Trauma & Orthopaedics,75,63,10
+2024-04-06,TGH,Urology,15,14,4
+2024-04-06,TGH,Paediatrics,8,9,0
+2024-04-07,TGH,Acute & General Medicine,70,67,6
+2024-04-07,TGH,Care of Older People,163,173,27
+2024-04-07,TGH,Respiratory,68,58,5
+2024-04-07,TGH,Cardiology,44,33,7
+2024-04-07,TGH,Gastroenterology,31,23,4
+2024-04-07,TGH,Stroke,39,37,3
+2024-04-07,TGH,General Surgery,49,67,17
+2024-04-07,TGH,Trauma & Orthopaedics,75,63,12
+2024-04-07,TGH,Urology,15,14,6
+2024-04-07,TGH,Paediatrics,8,9,3
+2024-04-08,TGH,Acute & General Medicine,70,72,8
+2024-04-08,TGH,Care of Older People,163,173,31
+2024-04-08,TGH,Respiratory,68,57,8
+2024-04-08,TGH,Cardiology,44,31,8
+2024-04-08,TGH,Gastroenterology,31,27,7
+2024-04-08,TGH,Stroke,39,36,4
+2024-04-08,TGH,General Surgery,49,61,22
+2024-04-08,TGH,Trauma & Orthopaedics,75,65,14
+2024-04-08,TGH,Urology,15,13,7
+2024-04-08,TGH,Paediatrics,8,7,3
+2024-04-09,TGH,Acute & General Medicine,70,67,6
+2024-04-09,TGH,Care of Older People,163,167,20
+2024-04-09,TGH,Respiratory,68,54,5
+2024-04-09,TGH,Cardiology,44,34,6
+2024-04-09,TGH,Gastroenterology,31,24,4
+2024-04-09,TGH,Stroke,39,34,3
+2024-04-09,TGH,General Surgery,49,57,15
+2024-04-09,TGH,Trauma & Orthopaedics,75,55,6
+2024-04-09,TGH,Urology,15,7,3
+2024-04-09,TGH,Paediatrics,8,7,0
+2024-04-10,TGH,Acute & General Medicine,70,60,6
+2024-04-10,TGH,Care of Older People,163,168,20
+2024-04-10,TGH,Respiratory,68,52,4
+2024-04-10,TGH,Cardiology,44,37,5
+2024-04-10,TGH,Gastroenterology,31,22,5
+2024-04-10,TGH,Stroke,39,34,2
+2024-04-10,TGH,General Surgery,49,58,15
+2024-04-10,TGH,Trauma & Orthopaedics,75,61,8
+2024-04-10,TGH,Urology,15,9,2
+2024-04-10,TGH,Paediatrics,8,7,0
+2024-04-11,TGH,Acute & General Medicine,70,61,8
+2024-04-11,TGH,Care of Older People,163,179,23
+2024-04-11,TGH,Respiratory,68,56,6
+2024-04-11,TGH,Cardiology,44,37,6
+2024-04-11,TGH,Gastroenterology,31,22,6
+2024-04-11,TGH,Stroke,39,35,2
+2024-04-11,TGH,General Surgery,49,56,14
+2024-04-11,TGH,Trauma & Orthopaedics,75,66,8
+2024-04-11,TGH,Urology,15,10,1
+2024-04-11,TGH,Paediatrics,8,10,0
+2024-04-12,TGH,Acute & General Medicine,70,66,4
+2024-04-12,TGH,Care of Older People,163,173,24
+2024-04-12,TGH,Respiratory,68,64,5
+2024-04-12,TGH,Cardiology,44,40,4
+2024-04-12,TGH,Gastroenterology,31,27,6
+2024-04-12,TGH,Stroke,39,34,2
+2024-04-12,TGH,General Surgery,49,59,12
+2024-04-12,TGH,Trauma & Orthopaedics,75,63,9
+2024-04-12,TGH,Urology,15,12,1
+2024-04-12,TGH,Paediatrics,8,7,1
+2024-04-13,TGH,Acute & General Medicine,70,58,4
+2024-04-13,TGH,Care of Older People,163,176,27
+2024-04-13,TGH,Respiratory,68,68,6
+2024-04-13,TGH,Cardiology,44,43,5
+2024-04-13,TGH,Gastroenterology,31,27,5
+2024-04-13,TGH,Stroke,39,34,2
+2024-04-13,TGH,General Surgery,49,57,8
+2024-04-13,TGH,Trauma & Orthopaedics,75,73,8
+2024-04-13,TGH,Urology,15,12,2
+2024-04-13,TGH,Paediatrics,8,6,1
+2024-04-14,TGH,Acute & General Medicine,70,65,10
+2024-04-14,TGH,Care of Older People,163,175,29
+2024-04-14,TGH,Respiratory,68,65,6
+2024-04-14,TGH,Cardiology,44,39,7
+2024-04-14,TGH,Gastroenterology,31,29,7
+2024-04-14,TGH,Stroke,39,37,2
+2024-04-14,TGH,General Surgery,49,58,14
+2024-04-14,TGH,Trauma & Orthopaedics,75,70,11
+2024-04-14,TGH,Urology,15,13,5
+2024-04-14,TGH,Paediatrics,8,8,3
+2024-04-15,TGH,Acute & General Medicine,70,74,17
+2024-04-15,TGH,Care of Older People,163,172,32
+2024-04-15,TGH,Respiratory,68,67,9
+2024-04-15,TGH,Cardiology,44,40,9
+2024-04-15,TGH,Gastroenterology,31,28,10
+2024-04-15,TGH,Stroke,39,35,2
+2024-04-15,TGH,General Surgery,49,53,17
+2024-04-15,TGH,Trauma & Orthopaedics,75,63,16
+2024-04-15,TGH,Urology,15,11,5
+2024-04-15,TGH,Paediatrics,8,7,3
+2024-04-16,TGH,Acute & General Medicine,70,64,11
+2024-04-16,TGH,Care of Older People,163,161,22
+2024-04-16,TGH,Respiratory,68,63,6
+2024-04-16,TGH,Cardiology,44,40,5
+2024-04-16,TGH,Gastroenterology,31,26,5
+2024-04-16,TGH,Stroke,39,35,1
+2024-04-16,TGH,General Surgery,49,47,8
+2024-04-16,TGH,Trauma & Orthopaedics,75,56,11
+2024-04-16,TGH,Urology,15,14,3
+2024-04-16,TGH,Paediatrics,8,3,1
+2024-04-17,TGH,Acute & General Medicine,70,68,14
+2024-04-17,TGH,Care of Older People,163,157,23
+2024-04-17,TGH,Respiratory,68,57,7
+2024-04-17,TGH,Cardiology,44,43,5
+2024-04-17,TGH,Gastroenterology,31,28,4
+2024-04-17,TGH,Stroke,39,41,2
+2024-04-17,TGH,General Surgery,49,51,10
+2024-04-17,TGH,Trauma & Orthopaedics,75,56,8
+2024-04-17,TGH,Urology,15,14,2
+2024-04-17,TGH,Paediatrics,8,5,1
+2024-04-18,TGH,Acute & General Medicine,70,62,11
+2024-04-18,TGH,Care of Older People,163,155,23
+2024-04-18,TGH,Respiratory,68,54,4
+2024-04-18,TGH,Cardiology,44,48,5
+2024-04-18,TGH,Gastroenterology,31,26,5
+2024-04-18,TGH,Stroke,39,40,2
+2024-04-18,TGH,General Surgery,49,59,12
+2024-04-18,TGH,Trauma & Orthopaedics,75,60,11
+2024-04-18,TGH,Urology,15,17,5
+2024-04-18,TGH,Paediatrics,8,7,1
+2024-04-19,TGH,Acute & General Medicine,70,60,10
+2024-04-19,TGH,Care of Older People,163,156,22
+2024-04-19,TGH,Respiratory,68,58,4
+2024-04-19,TGH,Cardiology,44,48,10
+2024-04-19,TGH,Gastroenterology,31,21,3
+2024-04-19,TGH,Stroke,39,38,1
+2024-04-19,TGH,General Surgery,49,54,12
+2024-04-19,TGH,Trauma & Orthopaedics,75,62,11
+2024-04-19,TGH,Urology,15,21,4
+2024-04-19,TGH,Paediatrics,8,7,1
+2024-04-20,TGH,Acute & General Medicine,70,63,11
+2024-04-20,TGH,Care of Older People,163,154,22
+2024-04-20,TGH,Respiratory,68,59,4
+2024-04-20,TGH,Cardiology,44,47,12
+2024-04-20,TGH,Gastroenterology,31,21,3
+2024-04-20,TGH,Stroke,39,36,2
+2024-04-20,TGH,General Surgery,49,53,12
+2024-04-20,TGH,Trauma & Orthopaedics,75,55,9
+2024-04-20,TGH,Urology,15,17,3
+2024-04-20,TGH,Paediatrics,8,7,0
+2024-04-21,TGH,Acute & General Medicine,70,68,12
+2024-04-21,TGH,Care of Older People,163,161,26
+2024-04-21,TGH,Respiratory,68,56,5
+2024-04-21,TGH,Cardiology,44,47,17
+2024-04-21,TGH,Gastroenterology,31,21,2
+2024-04-21,TGH,Stroke,39,36,3
+2024-04-21,TGH,General Surgery,49,55,15
+2024-04-21,TGH,Trauma & Orthopaedics,75,55,12
+2024-04-21,TGH,Urology,15,13,4
+2024-04-21,TGH,Paediatrics,8,8,0
+2024-04-22,TGH,Acute & General Medicine,70,70,16
+2024-04-22,TGH,Care of Older People,163,167,29
+2024-04-22,TGH,Respiratory,68,61,6
+2024-04-22,TGH,Cardiology,44,47,17
+2024-04-22,TGH,Gastroenterology,31,24,2
+2024-04-22,TGH,Stroke,39,37,3
+2024-04-22,TGH,General Surgery,49,53,21
+2024-04-22,TGH,Trauma & Orthopaedics,75,58,14
+2024-04-22,TGH,Urology,15,11,6
+2024-04-22,TGH,Paediatrics,8,13,1
+2024-04-23,TGH,Acute & General Medicine,70,71,6
+2024-04-23,TGH,Care of Older People,163,156,21
+2024-04-23,TGH,Respiratory,68,63,7
+2024-04-23,TGH,Cardiology,44,44,12
+2024-04-23,TGH,Gastroenterology,31,22,1
+2024-04-23,TGH,Stroke,39,32,1
+2024-04-23,TGH,General Surgery,49,48,10
+2024-04-23,TGH,Trauma & Orthopaedics,75,57,7
+2024-04-23,TGH,Urology,15,12,2
+2024-04-23,TGH,Paediatrics,8,11,0
+2024-04-24,TGH,Acute & General Medicine,70,69,7
+2024-04-24,TGH,Care of Older People,163,155,21
+2024-04-24,TGH,Respiratory,68,65,7
+2024-04-24,TGH,Cardiology,44,46,13
+2024-04-24,TGH,Gastroenterology,31,21,1
+2024-04-24,TGH,Stroke,39,30,1
+2024-04-24,TGH,General Surgery,49,56,9
+2024-04-24,TGH,Trauma & Orthopaedics,75,61,7
+2024-04-24,TGH,Urology,15,8,3
+2024-04-24,TGH,Paediatrics,8,5,0
+2024-04-25,TGH,Acute & General Medicine,70,66,9
+2024-04-25,TGH,Care of Older People,163,157,21
+2024-04-25,TGH,Respiratory,68,69,10
+2024-04-25,TGH,Cardiology,44,41,15
+2024-04-25,TGH,Gastroenterology,31,22,2
+2024-04-25,TGH,Stroke,39,29,2
+2024-04-25,TGH,General Surgery,49,57,11
+2024-04-25,TGH,Trauma & Orthopaedics,75,57,6
+2024-04-25,TGH,Urology,15,10,3
+2024-04-25,TGH,Paediatrics,8,7,0
+2024-04-26,TGH,Acute & General Medicine,70,64,11
+2024-04-26,TGH,Care of Older People,163,149,22
+2024-04-26,TGH,Respiratory,68,64,11
+2024-04-26,TGH,Cardiology,44,41,14
+2024-04-26,TGH,Gastroenterology,31,25,0
+2024-04-26,TGH,Stroke,39,29,3
+2024-04-26,TGH,General Surgery,49,46,11
+2024-04-26,TGH,Trauma & Orthopaedics,75,64,6
+2024-04-26,TGH,Urology,15,10,2
+2024-04-26,TGH,Paediatrics,8,12,0
+2024-04-27,TGH,Acute & General Medicine,70,61,13
+2024-04-27,TGH,Care of Older People,163,162,24
+2024-04-27,TGH,Respiratory,68,68,11
+2024-04-27,TGH,Cardiology,44,46,13
+2024-04-27,TGH,Gastroenterology,31,30,1
+2024-04-27,TGH,Stroke,39,30,3
+2024-04-27,TGH,General Surgery,49,49,9
+2024-04-27,TGH,Trauma & Orthopaedics,75,70,8
+2024-04-27,TGH,Urology,15,12,1
+2024-04-27,TGH,Paediatrics,8,8,0
+2024-04-28,TGH,Acute & General Medicine,70,60,13
+2024-04-28,TGH,Care of Older People,163,160,22
+2024-04-28,TGH,Respiratory,68,72,12
+2024-04-28,TGH,Cardiology,44,39,15
+2024-04-28,TGH,Gastroenterology,31,29,0
+2024-04-28,TGH,Stroke,39,31,3
+2024-04-28,TGH,General Surgery,49,41,11
+2024-04-28,TGH,Trauma & Orthopaedics,75,69,11
+2024-04-28,TGH,Urology,15,11,3
+2024-04-28,TGH,Paediatrics,8,11,0
+2024-04-29,TGH,Acute & General Medicine,70,70,15
+2024-04-29,TGH,Care of Older People,163,162,24
+2024-04-29,TGH,Respiratory,68,73,15
+2024-04-29,TGH,Cardiology,44,44,17
+2024-04-29,TGH,Gastroenterology,31,27,1
+2024-04-29,TGH,Stroke,39,32,4
+2024-04-29,TGH,General Surgery,49,44,14
+2024-04-29,TGH,Trauma & Orthopaedics,75,67,9
+2024-04-29,TGH,Urology,15,15,5
+2024-04-29,TGH,Paediatrics,8,12,4
+2024-04-30,TGH,Acute & General Medicine,70,53,3
+2024-04-30,TGH,Care of Older People,163,153,20
+2024-04-30,TGH,Respiratory,68,70,9
+2024-04-30,TGH,Cardiology,44,41,9
+2024-04-30,TGH,Gastroenterology,31,22,2
+2024-04-30,TGH,Stroke,39,32,4
+2024-04-30,TGH,General Surgery,49,40,6
+2024-04-30,TGH,Trauma & Orthopaedics,75,71,4
+2024-04-30,TGH,Urology,15,17,2
+2024-04-30,TGH,Paediatrics,8,9,0
+2024-05-01,TGH,Acute & General Medicine,70,52,3
+2024-05-01,TGH,Care of Older People,163,152,18
+2024-05-01,TGH,Respiratory,68,66,8
+2024-05-01,TGH,Cardiology,44,42,8
+2024-05-01,TGH,Gastroenterology,31,27,3
+2024-05-01,TGH,Stroke,39,35,4
+2024-05-01,TGH,General Surgery,49,49,6
+2024-05-01,TGH,Trauma & Orthopaedics,75,78,5
+2024-05-01,TGH,Urology,15,19,2
+2024-05-01,TGH,Paediatrics,8,7,1
+2024-05-02,TGH,Acute & General Medicine,70,56,4
+2024-05-02,TGH,Care of Older People,163,147,21
+2024-05-02,TGH,Respiratory,68,68,12
+2024-05-02,TGH,Cardiology,44,42,5
+2024-05-02,TGH,Gastroenterology,31,33,3
+2024-05-02,TGH,Stroke,39,33,4
+2024-05-02,TGH,General Surgery,49,53,7
+2024-05-02,TGH,Trauma & Orthopaedics,75,90,7
+2024-05-02,TGH,Urology,15,18,2
+2024-05-02,TGH,Paediatrics,8,5,1
+2024-05-03,TGH,Acute & General Medicine,70,52,4
+2024-05-03,TGH,Care of Older People,163,145,15
+2024-05-03,TGH,Respiratory,68,65,10
+2024-05-03,TGH,Cardiology,44,41,7
+2024-05-03,TGH,Gastroenterology,31,34,5
+2024-05-03,TGH,Stroke,39,36,4
+2024-05-03,TGH,General Surgery,49,46,6
+2024-05-03,TGH,Trauma & Orthopaedics,75,88,8
+2024-05-03,TGH,Urology,15,21,5
+2024-05-03,TGH,Paediatrics,8,3,0
+2024-05-04,TGH,Acute & General Medicine,70,55,3
+2024-05-04,TGH,Care of Older People,163,138,13
+2024-05-04,TGH,Respiratory,68,65,7
+2024-05-04,TGH,Cardiology,44,38,7
+2024-05-04,TGH,Gastroenterology,31,33,5
+2024-05-04,TGH,Stroke,39,37,2
+2024-05-04,TGH,General Surgery,49,42,6
+2024-05-04,TGH,Trauma & Orthopaedics,75,89,8
+2024-05-04,TGH,Urology,15,20,4
+2024-05-04,TGH,Paediatrics,8,5,0
+2024-05-05,TGH,Acute & General Medicine,70,65,11
+2024-05-05,TGH,Care of Older People,163,148,20
+2024-05-05,TGH,Respiratory,68,68,11
+2024-05-05,TGH,Cardiology,44,42,6
+2024-05-05,TGH,Gastroenterology,31,32,5
+2024-05-05,TGH,Stroke,39,40,2
+2024-05-05,TGH,General Surgery,49,47,8
+2024-05-05,TGH,Trauma & Orthopaedics,75,94,17
+2024-05-05,TGH,Urology,15,17,6
+2024-05-05,TGH,Paediatrics,8,6,1
+2024-05-06,TGH,Acute & General Medicine,70,60,11
+2024-05-06,TGH,Care of Older People,163,149,24
+2024-05-06,TGH,Respiratory,68,72,15
+2024-05-06,TGH,Cardiology,44,42,7
+2024-05-06,TGH,Gastroenterology,31,29,6
+2024-05-06,TGH,Stroke,39,40,2
+2024-05-06,TGH,General Surgery,49,42,7
+2024-05-06,TGH,Trauma & Orthopaedics,75,95,22
+2024-05-06,TGH,Urology,15,12,7
+2024-05-06,TGH,Paediatrics,8,4,2
+2024-05-07,TGH,Acute & General Medicine,70,56,7
+2024-05-07,TGH,Care of Older People,163,137,22
+2024-05-07,TGH,Respiratory,68,72,10
+2024-05-07,TGH,Cardiology,44,41,8
+2024-05-07,TGH,Gastroenterology,31,33,10
+2024-05-07,TGH,Stroke,39,40,2
+2024-05-07,TGH,General Surgery,49,40,5
+2024-05-07,TGH,Trauma & Orthopaedics,75,81,13
+2024-05-07,TGH,Urology,15,11,5
+2024-05-07,TGH,Paediatrics,8,3,0
+2024-05-08,TGH,Acute & General Medicine,70,50,3
+2024-05-08,TGH,Care of Older People,163,131,20
+2024-05-08,TGH,Respiratory,68,66,5
+2024-05-08,TGH,Cardiology,44,41,7
+2024-05-08,TGH,Gastroenterology,31,35,6
+2024-05-08,TGH,Stroke,39,36,1
+2024-05-08,TGH,General Surgery,49,50,6
+2024-05-08,TGH,Trauma & Orthopaedics,75,85,11
+2024-05-08,TGH,Urology,15,10,3
+2024-05-08,TGH,Paediatrics,8,4,0
+2024-05-09,TGH,Acute & General Medicine,70,53,7
+2024-05-09,TGH,Care of Older People,163,132,18
+2024-05-09,TGH,Respiratory,68,65,8
+2024-05-09,TGH,Cardiology,44,44,8
+2024-05-09,TGH,Gastroenterology,31,33,6
+2024-05-09,TGH,Stroke,39,37,1
+2024-05-09,TGH,General Surgery,49,48,5
+2024-05-09,TGH,Trauma & Orthopaedics,75,95,10
+2024-05-09,TGH,Urology,15,13,3
+2024-05-09,TGH,Paediatrics,8,5,0
+2024-05-10,TGH,Acute & General Medicine,70,43,6
+2024-05-10,TGH,Care of Older People,163,137,16
+2024-05-10,TGH,Respiratory,68,67,8
+2024-05-10,TGH,Cardiology,44,42,7
+2024-05-10,TGH,Gastroenterology,31,30,5
+2024-05-10,TGH,Stroke,39,36,0
+2024-05-10,TGH,General Surgery,49,50,5
+2024-05-10,TGH,Trauma & Orthopaedics,75,98,12
+2024-05-10,TGH,Urology,15,16,2
+2024-05-10,TGH,Paediatrics,8,5,0
+2024-05-11,TGH,Acute & General Medicine,70,43,4
+2024-05-11,TGH,Care of Older People,163,144,20
+2024-05-11,TGH,Respiratory,68,65,8
+2024-05-11,TGH,Cardiology,44,40,5
+2024-05-11,TGH,Gastroenterology,31,29,5
+2024-05-11,TGH,Stroke,39,38,0
+2024-05-11,TGH,General Surgery,49,50,3
+2024-05-11,TGH,Trauma & Orthopaedics,75,95,12
+2024-05-11,TGH,Urology,15,14,1
+2024-05-11,TGH,Paediatrics,8,5,0
+2024-05-12,TGH,Acute & General Medicine,70,53,6
+2024-05-12,TGH,Care of Older People,163,149,25
+2024-05-12,TGH,Respiratory,68,66,9
+2024-05-12,TGH,Cardiology,44,40,9
+2024-05-12,TGH,Gastroenterology,31,31,6
+2024-05-12,TGH,Stroke,39,39,2
+2024-05-12,TGH,General Surgery,49,46,7
+2024-05-12,TGH,Trauma & Orthopaedics,75,97,18
+2024-05-12,TGH,Urology,15,11,4
+2024-05-12,TGH,Paediatrics,8,5,1
+2024-05-13,TGH,Acute & General Medicine,70,62,9
+2024-05-13,TGH,Care of Older People,163,152,28
+2024-05-13,TGH,Respiratory,68,74,12
+2024-05-13,TGH,Cardiology,44,43,9
+2024-05-13,TGH,Gastroenterology,31,34,10
+2024-05-13,TGH,Stroke,39,35,3
+2024-05-13,TGH,General Surgery,49,49,15
+2024-05-13,TGH,Trauma & Orthopaedics,75,92,23
+2024-05-13,TGH,Urology,15,9,5
+2024-05-13,TGH,Paediatrics,8,13,1
+2024-05-14,TGH,Acute & General Medicine,70,63,5
+2024-05-14,TGH,Care of Older People,163,151,24
+2024-05-14,TGH,Respiratory,68,75,10
+2024-05-14,TGH,Cardiology,44,43,7
+2024-05-14,TGH,Gastroenterology,31,28,3
+2024-05-14,TGH,Stroke,39,35,1
+2024-05-14,TGH,General Surgery,49,44,6
+2024-05-14,TGH,Trauma & Orthopaedics,75,76,14
+2024-05-14,TGH,Urology,15,7,2
+2024-05-14,TGH,Paediatrics,8,11,1
+2024-05-15,TGH,Acute & General Medicine,70,60,5
+2024-05-15,TGH,Care of Older People,163,153,23
+2024-05-15,TGH,Respiratory,68,72,10
+2024-05-15,TGH,Cardiology,44,48,6
+2024-05-15,TGH,Gastroenterology,31,29,2
+2024-05-15,TGH,Stroke,39,37,1
+2024-05-15,TGH,General Surgery,49,46,6
+2024-05-15,TGH,Trauma & Orthopaedics,75,71,11
+2024-05-15,TGH,Urology,15,10,2
+2024-05-15,TGH,Paediatrics,8,7,1
+2024-05-16,TGH,Acute & General Medicine,70,48,4
+2024-05-16,TGH,Care of Older People,163,154,22
+2024-05-16,TGH,Respiratory,68,67,9
+2024-05-16,TGH,Cardiology,44,44,7
+2024-05-16,TGH,Gastroenterology,31,33,2
+2024-05-16,TGH,Stroke,39,40,0
+2024-05-16,TGH,General Surgery,49,59,7
+2024-05-16,TGH,Trauma & Orthopaedics,75,75,11
+2024-05-16,TGH,Urology,15,12,2
+2024-05-16,TGH,Paediatrics,8,7,1
+2024-05-17,TGH,Acute & General Medicine,70,50,6
+2024-05-17,TGH,Care of Older People,163,147,19
+2024-05-17,TGH,Respiratory,68,64,10
+2024-05-17,TGH,Cardiology,44,41,6
+2024-05-17,TGH,Gastroenterology,31,33,3
+2024-05-17,TGH,Stroke,39,40,1
+2024-05-17,TGH,General Surgery,49,65,6
+2024-05-17,TGH,Trauma & Orthopaedics,75,78,11
+2024-05-17,TGH,Urology,15,11,2
+2024-05-17,TGH,Paediatrics,8,9,0
+2024-05-18,TGH,Acute & General Medicine,70,44,6
+2024-05-18,TGH,Care of Older People,163,152,18
+2024-05-18,TGH,Respiratory,68,57,10
+2024-05-18,TGH,Cardiology,44,30,5
+2024-05-18,TGH,Gastroenterology,31,33,3
+2024-05-18,TGH,Stroke,39,36,2
+2024-05-18,TGH,General Surgery,49,60,5
+2024-05-18,TGH,Trauma & Orthopaedics,75,79,12
+2024-05-18,TGH,Urology,15,14,2
+2024-05-18,TGH,Paediatrics,8,13,0
+2024-05-19,TGH,Acute & General Medicine,70,52,9
+2024-05-19,TGH,Care of Older People,163,153,19
+2024-05-19,TGH,Respiratory,68,67,13
+2024-05-19,TGH,Cardiology,44,35,5
+2024-05-19,TGH,Gastroenterology,31,29,5
+2024-05-19,TGH,Stroke,39,34,3
+2024-05-19,TGH,General Surgery,49,55,11
+2024-05-19,TGH,Trauma & Orthopaedics,75,81,17
+2024-05-19,TGH,Urology,15,14,5
+2024-05-19,TGH,Paediatrics,8,12,2
+2024-05-20,TGH,Acute & General Medicine,70,54,12
+2024-05-20,TGH,Care of Older People,163,146,25
+2024-05-20,TGH,Respiratory,68,70,16
+2024-05-20,TGH,Cardiology,44,31,6
+2024-05-20,TGH,Gastroenterology,31,29,7
+2024-05-20,TGH,Stroke,39,36,5
+2024-05-20,TGH,General Surgery,49,60,16
+2024-05-20,TGH,Trauma & Orthopaedics,75,80,18
+2024-05-20,TGH,Urology,15,15,5
+2024-05-20,TGH,Paediatrics,8,13,3

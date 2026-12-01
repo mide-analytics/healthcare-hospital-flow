@@ -1,0 +1,4 @@
+site_id,site_name,site_short,site_role,latitude,longitude,core_ga_beds,site_order
+TGH,Thamesbrook General Hospital,Thamesbrook General,Major acute (MTC unit),51.456,-0.971,562,1
+LFH,Lindenford Hospital,Lindenford,Acute,51.401,-1.323,348,2
+FCH,Fernmoor Community Hospital,Fernmoor Community,Community (UTC only),51.542,-1.145,0,3

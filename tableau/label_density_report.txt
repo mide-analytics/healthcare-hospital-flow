@@ -1,0 +1,11 @@
+AE By Department @ A&E Performance: 5 rows x 43.0px (need 16.4), longest label 7 ch (fits 8), header 67px of 712px, labels=on
+AE By Hour @ A&E Performance: 24 cols x 26.6px (need 19.2), longest 2 ch
+AE Time Bands @ A&E Performance: 9 cols x 57.1px (need 52.2), longest 7 ch
+HO Delay Bands @ Ambulance Handovers: 6 rows x 35.8px (need 16.4), longest label 10 ch (fits 10), header 86px of 588px, labels=on
+HO By Hour @ Ambulance Handovers: 24 cols x 21.4px (need 19.2), longest 2 ch
+BD By Specialty @ Beds & Occupancy: 10 rows x 21.5px (need 16.4), longest label 12 ch (fits 13), header 100px of 588px, labels=on
+DC By Pathway @ Discharge & Length of Stay: 5 rows x 43.0px (need 16.4), longest label 24 ch (fits 25), header 179px of 588px, labels=on
+DC LOS By Specialty @ Discharge & Length of Stay: 10 rows x 21.5px (need 16.4), longest label 12 ch (fits 13), header 100px of 464px, labels=on
+DC By Weekday @ Discharge & Length of Stay: 7 cols x 55.7px (need 39.0), longest 5 ch
+WI 4-Hour Curve @ What-if & Planned Care: 13 cols x 39.5px (need 25.8), longest 3 ch
+WI RTT By Specialty @ What-if & Planned Care: 12 rows x 45.1px (need 16.4), longest label 21 ch (fits 21), header 159px of 340px, labels=on

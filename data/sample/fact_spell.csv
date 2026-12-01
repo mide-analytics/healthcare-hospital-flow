@@ -1,0 +1,501 @@
+spell_id,site_id,admit_date,admit_hour,admission_method,age_band,specialty,nbh_code,discharge_date,is_discharged,los_days,los_7plus,los_21plus,is_zero_los,discharge_ready_date,drd_recorded,delay_days,is_delayed,delay_band,delay_band_order,discharge_pathway,discharged_before_noon,is_weekend_discharge,readmitted_30d
+43792,TGH,2024-04-01,2,Emergency via ED,18-39,Respiratory,N30,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43823,TGH,2024-04-01,1,Emergency via ED,65-79,Stroke,N03,2024-04-10,1,9.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43904,TGH,2024-04-01,5,Emergency via ED,40-64,Acute & General Medicine,N20,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43908,TGH,2024-04-01,14,Emergency via ED,80+,Trauma & Orthopaedics,N11,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43910,TGH,2024-04-01,0,Emergency via ED,40-64,Acute & General Medicine,N09,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43911,TGH,2024-04-01,13,Emergency via ED,80+,Care of Older People,N06,2024-04-11,1,10.0,1,0,0,2024-04-08,1,3.0,1,1-3 days,2,P1 home with support,0,0,0
+43915,TGH,2024-04-01,1,Emergency via ED,40-64,Acute & General Medicine,N04,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+43916,TGH,2024-04-01,17,Emergency via ED,65-79,Care of Older People,N11,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43917,TGH,2024-04-01,6,Emergency via ED,80+,Acute & General Medicine,N14,2024-04-12,1,11.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+43918,TGH,2024-04-01,3,Emergency via ED,65-79,Respiratory,N03,2024-04-16,1,15.0,1,0,0,2024-04-16,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43919,TGH,2024-04-01,3,Emergency via ED,40-64,Acute & General Medicine,N13,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43920,TGH,2024-04-01,9,Emergency via ED,65-79,Acute & General Medicine,N03,2024-04-06,1,5.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P1 home with support,0,1,0
+43921,TGH,2024-04-01,0,Emergency via ED,80+,Trauma & Orthopaedics,N08,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+43925,TGH,2024-04-01,1,Emergency via ED,65-79,Acute & General Medicine,N13,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43926,TGH,2024-04-01,3,Emergency via ED,80+,Cardiology,N13,2024-04-15,1,14.0,1,0,0,2024-04-13,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+43929,TGH,2024-04-01,2,Emergency via ED,80+,Respiratory,N03,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43941,TGH,2024-04-01,16,Emergency via ED,40-64,General Surgery,N13,2024-04-13,1,12.0,1,0,0,2024-04-13,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+43945,TGH,2024-04-01,4,Emergency via ED,40-64,General Surgery,N11,2024-04-22,1,21.0,1,1,0,2024-04-20,1,2.0,1,1-3 days,2,P1 home with support,0,0,0
+43946,TGH,2024-04-01,4,Emergency via ED,80+,Care of Older People,N16,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43948,TGH,2024-04-01,4,Emergency via ED,80+,Trauma & Orthopaedics,N03,2024-04-20,1,19.0,1,0,0,2024-04-17,1,3.0,1,1-3 days,2,P1 home with support,0,1,0
+43949,TGH,2024-04-01,5,Emergency via ED,80+,Trauma & Orthopaedics,N12,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+43950,TGH,2024-04-01,8,Emergency via ED,80+,Respiratory,N13,2024-04-06,1,5.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+43952,TGH,2024-04-01,4,Emergency via ED,40-64,Urology,N11,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43955,LFH,2024-04-01,10,Emergency via ED,18-39,Acute & General Medicine,N26,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43958,LFH,2024-04-01,9,Emergency via ED,65-79,Care of Older People,N25,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43960,LFH,2024-04-01,8,Emergency via ED,40-64,General Surgery,N25,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43961,LFH,2024-04-01,1,Emergency via ED,80+,Stroke,N25,2024-04-09,1,8.0,1,0,0,2024-04-07,1,2.0,1,1-3 days,2,P1 home with support,0,0,1
+43962,LFH,2024-04-01,8,Emergency via ED,65-79,Acute & General Medicine,N19,2024-04-10,1,9.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43963,LFH,2024-04-01,12,Emergency via ED,65-79,Gastroenterology,N22,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43966,LFH,2024-04-01,6,Emergency via ED,80+,Care of Older People,N22,2024-04-08,1,7.0,1,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,1
+43968,LFH,2024-04-01,0,Emergency via ED,40-64,Urology,N18,2024-04-07,1,6.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,1
+43969,LFH,2024-04-01,3,Emergency via ED,80+,Urology,N20,2024-04-22,1,21.0,1,1,0,2024-04-05,1,17.0,1,14-20 days,5,P3 care home,0,0,0
+43970,LFH,2024-04-01,0,Emergency via ED,80+,Trauma & Orthopaedics,N25,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43972,LFH,2024-04-01,5,Emergency via ED,65-79,Respiratory,N23,2024-05-06,1,35.0,1,1,0,2024-05-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+43974,LFH,2024-04-01,1,Emergency via ED,40-64,Acute & General Medicine,N25,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43978,LFH,2024-04-01,13,Emergency via ED,40-64,Acute & General Medicine,N25,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+43979,LFH,2024-04-01,21,Emergency via ED,65-79,General Surgery,N25,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+43985,LFH,2024-04-01,7,Emergency via ED,80+,Care of Older People,N25,2024-04-08,1,7.0,1,0,0,2024-04-05,1,3.0,1,1-3 days,2,P0 home (no new support),0,0,0
+43986,LFH,2024-04-01,15,Emergency via ED,18-39,Stroke,N24,2024-04-11,1,10.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44009,TGH,2024-04-01,10,Emergency via ED,65-79,Respiratory,N11,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44010,TGH,2024-04-02,13,Emergency via ED,65-79,Gastroenterology,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,1,0,0
+44011,TGH,2024-04-02,12,Emergency via ED,80+,Care of Older People,N09,2024-04-02,1,0.0,0,0,1,,1,,0,,0,Died in hospital,0,0,0
+44012,TGH,2024-04-02,5,Emergency via ED,40-64,Acute & General Medicine,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44013,TGH,2024-04-01,22,Emergency via ED,40-64,Gastroenterology,N12,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44014,TGH,2024-04-01,20,Emergency via ED,40-64,General Surgery,N11,2024-04-09,1,8.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44015,TGH,2024-04-02,14,Emergency via ED,65-79,Gastroenterology,N02,2024-04-15,1,13.0,1,0,0,2024-04-15,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44016,TGH,2024-04-02,2,Emergency via ED,65-79,Gastroenterology,N09,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44017,TGH,2024-04-02,1,Emergency via ED,80+,Cardiology,N02,2024-04-08,1,6.0,0,0,0,2024-04-05,1,3.0,1,1-3 days,2,P1 home with support,0,0,0
+44018,TGH,2024-04-02,2,Emergency via ED,40-64,General Surgery,N13,2024-04-08,1,6.0,0,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44019,TGH,2024-04-02,0,Emergency via ED,80+,Respiratory,N13,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44020,TGH,2024-04-01,20,Emergency via ED,80+,Care of Older People,N02,2024-04-11,1,10.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44021,TGH,2024-04-01,12,Emergency via ED,65-79,Care of Older People,N03,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44022,TGH,2024-04-01,10,Emergency via ED,80+,Care of Older People,N11,2024-04-14,1,13.0,1,0,0,2024-04-09,1,5.0,1,4-6 days,3,P1 home with support,0,1,0
+44023,TGH,2024-04-01,17,Emergency via ED,40-64,Acute & General Medicine,N33,2024-04-10,1,9.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44024,TGH,2024-04-02,5,Emergency via ED,65-79,Respiratory,N01,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44025,TGH,2024-04-01,13,Emergency via ED,0-17,Paediatrics,N04,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44026,TGH,2024-04-02,3,Emergency via ED,80+,Care of Older People,N11,2024-04-07,1,5.0,0,0,0,,1,,0,,0,Died in hospital,0,1,0
+44027,TGH,2024-04-01,9,Emergency via ED,65-79,Acute & General Medicine,N13,2024-04-12,1,11.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44028,TGH,2024-04-01,13,Emergency via ED,0-17,Paediatrics,N11,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44029,TGH,2024-04-02,7,Emergency via ED,40-64,Respiratory,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44030,TGH,2024-04-01,17,Emergency via ED,80+,Acute & General Medicine,N11,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44031,TGH,2024-04-02,11,Emergency via ED,65-79,Cardiology,N15,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44032,TGH,2024-04-01,23,Emergency via ED,65-79,General Surgery,N04,2024-04-10,1,9.0,1,0,0,2024-04-06,1,4.0,1,4-6 days,3,P1 home with support,0,0,0
+44033,TGH,2024-04-02,6,Emergency via ED,65-79,Gastroenterology,N02,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44034,TGH,2024-04-01,8,Emergency via ED,80+,Cardiology,N03,2024-04-08,1,7.0,1,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44035,TGH,2024-04-01,21,Emergency via ED,80+,Care of Older People,N03,2024-04-15,1,14.0,1,0,0,2024-04-06,1,9.0,1,7-13 days,4,P2 rehab / community bed,0,0,1
+44036,TGH,2024-04-02,6,Emergency via ED,80+,Trauma & Orthopaedics,N14,2024-04-13,1,11.0,1,0,0,2024-04-11,1,2.0,1,1-3 days,2,P0 home (no new support),0,1,1
+44037,TGH,2024-04-01,13,Emergency via ED,80+,Respiratory,N11,2024-04-13,1,12.0,1,0,0,2024-04-08,1,5.0,1,4-6 days,3,P2 rehab / community bed,0,1,0
+44038,TGH,2024-04-02,2,Emergency via ED,65-79,Care of Older People,N14,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44039,TGH,2024-04-02,2,Emergency via ED,80+,Care of Older People,N11,2024-04-25,1,23.0,1,1,0,,0,,0,,0,P2 rehab / community bed,0,0,0
+44040,TGH,2024-04-01,14,Emergency via ED,80+,Care of Older People,N08,2024-04-18,1,17.0,1,0,0,2024-04-18,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,0
+44041,TGH,2024-04-02,17,Emergency via ED,40-64,Gastroenterology,N13,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P1 home with support,1,1,0
+44042,TGH,2024-04-02,17,Emergency via ED,65-79,Respiratory,N11,2024-04-06,1,4.0,0,0,0,2024-04-04,1,2.0,1,1-3 days,2,P3 care home,0,1,1
+44043,TGH,2024-04-02,0,Emergency via ED,65-79,Cardiology,N11,2024-04-09,1,7.0,1,0,0,2024-04-05,1,4.0,1,4-6 days,3,P2 rehab / community bed,0,0,1
+44044,TGH,2024-04-01,21,Emergency via ED,80+,Care of Older People,N12,2024-04-23,1,22.0,1,1,0,2024-04-23,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,1
+44045,TGH,2024-04-02,3,Emergency via ED,40-64,Acute & General Medicine,N03,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44046,TGH,2024-04-01,14,Emergency via ED,18-39,General Surgery,N07,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44047,TGH,2024-04-01,19,Emergency via ED,18-39,General Surgery,N07,2024-04-05,1,4.0,0,0,0,,0,,0,,0,P0 home (no new support),0,0,0
+44048,TGH,2024-04-01,18,Emergency via ED,80+,Care of Older People,N03,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44049,TGH,2024-04-02,9,Emergency via ED,65-79,Cardiology,N03,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44050,TGH,2024-04-02,9,Emergency via ED,80+,Care of Older People,N05,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44051,TGH,2024-04-01,18,Emergency via ED,40-64,Stroke,N02,2024-04-20,1,19.0,1,0,0,2024-04-20,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44052,TGH,2024-04-02,6,Emergency via ED,80+,Respiratory,N03,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P1 home with support,0,1,1
+44053,TGH,2024-04-01,20,Emergency via ED,65-79,Respiratory,N33,2024-04-12,1,11.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44054,TGH,2024-04-01,23,Emergency via ED,65-79,Respiratory,N13,2024-04-09,1,8.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44055,TGH,2024-04-02,11,Emergency via ED,80+,Acute & General Medicine,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44056,TGH,2024-04-02,7,Emergency via ED,18-39,Acute & General Medicine,N33,2024-04-04,1,2.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44057,TGH,2024-04-02,4,Emergency via ED,80+,Respiratory,N07,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44058,TGH,2024-04-02,0,Emergency via ED,65-79,Care of Older People,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44059,TGH,2024-04-01,22,Emergency via ED,80+,Trauma & Orthopaedics,N13,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44060,TGH,2024-04-01,18,Emergency via ED,40-64,Cardiology,N13,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44061,TGH,2024-04-01,21,Emergency via ED,40-64,Trauma & Orthopaedics,N11,2024-04-17,1,16.0,1,0,0,2024-04-15,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44062,TGH,2024-04-01,7,Emergency via ED,0-17,Paediatrics,N09,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44063,TGH,2024-04-02,12,Emergency via ED,80+,Care of Older People,N12,2024-04-29,1,27.0,1,1,0,2024-04-27,1,2.0,1,1-3 days,2,P0 home (no new support),1,0,1
+44064,TGH,2024-04-02,5,Emergency via ED,18-39,Gastroenterology,N12,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44065,TGH,2024-04-02,11,Emergency via ED,80+,General Surgery,N03,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44066,TGH,2024-04-01,13,Emergency via ED,40-64,Acute & General Medicine,N09,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44067,TGH,2024-04-02,7,Emergency via ED,80+,Care of Older People,N14,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44068,TGH,2024-04-02,10,Emergency via ED,80+,Cardiology,N02,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44069,TGH,2024-04-01,17,Emergency via ED,0-17,Paediatrics,N12,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44070,TGH,2024-04-02,13,Emergency via ED,80+,Care of Older People,N11,2024-04-23,1,21.0,1,1,0,2024-04-08,1,15.0,1,14-20 days,5,P2 rehab / community bed,1,0,0
+44071,TGH,2024-04-01,17,Emergency via ED,40-64,Cardiology,N11,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44072,TGH,2024-04-01,19,Emergency via ED,40-64,General Surgery,N02,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44073,TGH,2024-04-02,21,Emergency via ED,40-64,Trauma & Orthopaedics,N02,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44074,TGH,2024-04-01,22,Emergency via ED,80+,Care of Older People,N12,2024-04-26,1,25.0,1,1,0,2024-04-26,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44075,TGH,2024-04-02,1,Emergency via ED,0-17,Paediatrics,N12,2024-04-08,1,6.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44076,TGH,2024-04-01,8,Emergency via ED,40-64,General Surgery,N02,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44077,LFH,2024-04-01,15,Emergency via ED,40-64,Gastroenterology,N25,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44078,LFH,2024-04-01,23,Emergency via ED,40-64,General Surgery,N22,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44079,LFH,2024-04-01,10,Emergency via ED,18-39,Acute & General Medicine,N25,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44080,LFH,2024-04-01,21,Emergency via ED,80+,Care of Older People,N19,2024-05-02,1,31.0,1,1,0,2024-05-02,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,0
+44081,LFH,2024-04-02,9,Emergency via ED,65-79,Respiratory,N22,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,1
+44082,LFH,2024-04-02,0,Emergency via ED,40-64,General Surgery,N25,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44083,LFH,2024-04-02,18,Emergency via ED,80+,Respiratory,N24,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,0
+44084,LFH,2024-04-02,5,Emergency via ED,80+,Trauma & Orthopaedics,N24,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,1,0,0
+44085,LFH,2024-04-01,21,Emergency via ED,80+,Trauma & Orthopaedics,N22,2024-04-10,1,9.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44086,LFH,2024-04-02,4,Emergency via ED,65-79,Trauma & Orthopaedics,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44087,LFH,2024-04-02,11,Emergency via ED,80+,Cardiology,N25,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,0
+44088,LFH,2024-04-01,18,Emergency via ED,40-64,Cardiology,N23,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44089,LFH,2024-04-01,16,Emergency via ED,40-64,Acute & General Medicine,N21,2024-04-08,1,7.0,1,0,0,2024-04-05,1,3.0,1,1-3 days,2,P2 rehab / community bed,1,0,1
+44090,LFH,2024-04-03,10,Emergency via ED,80+,Care of Older People,N25,2024-04-08,1,5.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,1
+44091,LFH,2024-04-01,21,Emergency via ED,0-17,Paediatrics,N27,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44092,LFH,2024-04-02,6,Emergency via ED,65-79,Cardiology,N28,2024-04-15,1,13.0,1,0,0,2024-04-07,1,8.0,1,7-13 days,4,P3 care home,0,0,0
+44093,LFH,2024-04-01,16,Emergency via ED,80+,Care of Older People,N32,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44094,LFH,2024-04-01,14,Emergency via ED,80+,Stroke,N26,2024-04-08,1,7.0,1,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44095,LFH,2024-04-01,16,Emergency via ED,65-79,Acute & General Medicine,N20,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44096,LFH,2024-04-03,18,Emergency via ED,18-39,Respiratory,N22,2024-04-12,1,9.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44097,LFH,2024-04-01,17,Emergency via ED,40-64,Acute & General Medicine,N22,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44098,LFH,2024-04-02,0,Emergency via ED,80+,General Surgery,N25,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44099,LFH,2024-04-02,9,Emergency via ED,40-64,Gastroenterology,N31,2024-04-09,1,7.0,1,0,0,2024-04-06,1,3.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44100,LFH,2024-04-02,9,Emergency via ED,80+,Gastroenterology,N25,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,0
+44101,LFH,2024-04-02,8,Emergency via ED,65-79,Cardiology,N20,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44102,LFH,2024-04-01,17,Emergency via ED,18-39,Acute & General Medicine,N27,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44103,LFH,2024-04-01,22,Emergency via ED,40-64,Urology,N21,2024-04-11,1,10.0,1,0,0,2024-04-04,1,7.0,1,7-13 days,4,P2 rehab / community bed,1,0,0
+44104,LFH,2024-04-02,1,Emergency via ED,80+,Care of Older People,N25,2024-04-15,1,13.0,1,0,0,2024-04-12,1,3.0,1,1-3 days,2,P0 home (no new support),1,0,1
+44105,LFH,2024-04-01,10,Emergency via ED,40-64,Cardiology,N22,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44106,LFH,2024-04-01,8,Emergency via ED,18-39,General Surgery,N32,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44107,LFH,2024-04-01,6,Emergency via ED,0-17,Paediatrics,N25,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44108,LFH,2024-04-02,4,Emergency via ED,18-39,Acute & General Medicine,N23,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44109,LFH,2024-04-02,7,Emergency via ED,65-79,General Surgery,N19,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44110,LFH,2024-04-02,14,Emergency via ED,40-64,Acute & General Medicine,N25,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44111,LFH,2024-04-03,2,Emergency via ED,80+,Stroke,N25,2024-04-13,1,10.0,1,0,0,2024-04-13,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,1
+44112,LFH,2024-04-01,12,Emergency via ED,0-17,Paediatrics,N18,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44113,LFH,2024-04-01,18,Emergency via ED,40-64,Acute & General Medicine,N25,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44114,LFH,2024-04-02,6,Emergency via ED,80+,Care of Older People,N20,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P1 home with support,1,1,0
+44115,LFH,2024-04-02,0,Emergency via ED,80+,Acute & General Medicine,N22,2024-04-12,1,10.0,1,0,0,2024-04-08,1,4.0,1,4-6 days,3,P3 care home,0,0,0
+44116,LFH,2024-04-03,5,Emergency via ED,80+,Care of Older People,N18,2024-04-07,1,4.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P1 home with support,1,1,0
+44117,LFH,2024-04-02,3,Emergency via ED,0-17,Paediatrics,N25,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44118,LFH,2024-04-01,17,Emergency via ED,0-17,Paediatrics,N22,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44119,LFH,2024-04-01,16,Emergency via ED,18-39,Trauma & Orthopaedics,N22,2024-04-09,1,8.0,1,0,0,2024-04-07,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44120,TGH,2024-04-01,14,Emergency via ED,18-39,General Surgery,N05,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44121,TGH,2024-04-01,19,Emergency direct (SDEC/GP),40-64,Acute & General Medicine,N35,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44122,TGH,2024-04-01,15,Emergency direct (SDEC/GP),80+,Care of Older People,N12,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44123,TGH,2024-04-01,17,Emergency direct (SDEC/GP),65-79,Cardiology,N03,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44124,TGH,2024-04-01,13,Emergency direct (SDEC/GP),65-79,Respiratory,N24,2024-04-08,1,7.0,1,0,0,2024-04-06,1,2.0,1,1-3 days,2,P1 home with support,0,0,0
+44125,TGH,2024-04-01,20,Emergency direct (SDEC/GP),40-64,Trauma & Orthopaedics,N03,2024-04-12,1,11.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44126,TGH,2024-04-01,20,Emergency direct (SDEC/GP),18-39,General Surgery,N03,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44127,TGH,2024-04-01,15,Emergency direct (SDEC/GP),65-79,Trauma & Orthopaedics,N06,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44128,TGH,2024-04-01,13,Emergency direct (SDEC/GP),80+,Cardiology,N09,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44129,TGH,2024-04-01,17,Emergency direct (SDEC/GP),65-79,Trauma & Orthopaedics,N11,2024-04-29,1,28.0,1,1,0,2024-04-09,1,20.0,1,14-20 days,5,P3 care home,0,0,0
+44130,TGH,2024-04-01,13,Emergency direct (SDEC/GP),65-79,Respiratory,N08,2024-04-09,1,8.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44131,TGH,2024-04-01,17,Emergency direct (SDEC/GP),0-17,Paediatrics,N05,2024-04-06,1,5.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44132,TGH,2024-04-01,10,Emergency direct (SDEC/GP),65-79,Acute & General Medicine,N11,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44133,TGH,2024-04-01,17,Emergency direct (SDEC/GP),40-64,Gastroenterology,N13,2024-04-08,1,7.0,1,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44134,TGH,2024-04-01,15,Emergency direct (SDEC/GP),40-64,General Surgery,N13,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,1
+44135,TGH,2024-04-01,11,Emergency direct (SDEC/GP),18-39,Respiratory,N11,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44136,TGH,2024-04-01,13,Emergency direct (SDEC/GP),65-79,Urology,N05,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44137,TGH,2024-04-01,18,Emergency direct (SDEC/GP),18-39,Trauma & Orthopaedics,N11,2024-04-02,1,1.0,0,0,0,2024-04-01,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44138,TGH,2024-04-01,10,Emergency direct (SDEC/GP),0-17,Paediatrics,N11,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44139,TGH,2024-04-01,17,Emergency direct (SDEC/GP),40-64,Gastroenterology,N35,2024-04-08,1,7.0,1,0,0,2024-04-05,1,3.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44140,TGH,2024-04-01,15,Emergency direct (SDEC/GP),18-39,Acute & General Medicine,N11,2024-04-06,1,5.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44141,TGH,2024-04-01,9,Emergency direct (SDEC/GP),65-79,Trauma & Orthopaedics,N07,2024-04-13,1,12.0,1,0,0,2024-04-06,1,7.0,1,7-13 days,4,P2 rehab / community bed,0,1,0
+44142,TGH,2024-04-01,12,Emergency direct (SDEC/GP),18-39,Acute & General Medicine,N03,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44143,TGH,2024-04-01,8,Elective,40-64,Gastroenterology,N12,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44144,TGH,2024-04-01,8,Elective,40-64,Trauma & Orthopaedics,N03,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44145,TGH,2024-04-01,8,Elective,65-79,General Surgery,N13,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44146,TGH,2024-04-01,8,Elective,40-64,Trauma & Orthopaedics,N13,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44147,TGH,2024-04-01,8,Elective,40-64,General Surgery,N06,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44148,TGH,2024-04-01,8,Elective,40-64,General Surgery,N11,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44149,TGH,2024-04-01,8,Elective,40-64,Trauma & Orthopaedics,N11,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44150,TGH,2024-04-01,8,Elective,40-64,General Surgery,N12,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44151,TGH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N12,2024-04-08,1,7.0,1,0,0,2024-04-03,1,5.0,1,4-6 days,3,P0 home (no new support),0,0,0
+44152,TGH,2024-04-01,8,Elective,80+,Trauma & Orthopaedics,N05,2024-04-07,1,6.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44153,TGH,2024-04-01,8,Elective,65-79,Urology,N13,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,1
+44154,TGH,2024-04-01,8,Elective,65-79,Cardiology,N11,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44155,TGH,2024-04-01,8,Elective,40-64,General Surgery,N05,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44156,TGH,2024-04-01,8,Elective,65-79,Urology,N13,2024-04-05,1,4.0,0,0,0,2024-04-03,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44157,TGH,2024-04-01,8,Elective,40-64,Trauma & Orthopaedics,N11,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44158,TGH,2024-04-01,8,Elective,65-79,General Surgery,N12,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44159,TGH,2024-04-01,8,Elective,65-79,Gastroenterology,N13,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44160,TGH,2024-04-01,8,Elective,80+,Trauma & Orthopaedics,N11,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44161,TGH,2024-04-01,8,Elective,40-64,Gastroenterology,N14,2024-04-05,1,4.0,0,0,0,2024-04-02,1,3.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44162,TGH,2024-04-01,8,Elective,18-39,Urology,N11,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44163,TGH,2024-04-01,8,Elective,65-79,Cardiology,N13,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44164,TGH,2024-04-01,8,Elective,80+,General Surgery,N06,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44165,TGH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N03,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44166,TGH,2024-04-01,8,Elective,80+,Trauma & Orthopaedics,N11,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44167,TGH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N03,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44168,TGH,2024-04-01,8,Elective,40-64,Urology,N03,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,1
+44169,TGH,2024-04-01,8,Elective,65-79,General Surgery,N02,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44170,TGH,2024-04-01,8,Elective,65-79,General Surgery,N10,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44171,TGH,2024-04-01,8,Elective,18-39,Trauma & Orthopaedics,N09,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44172,LFH,2024-04-01,13,Emergency direct (SDEC/GP),80+,Cardiology,N26,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44173,LFH,2024-04-01,13,Emergency direct (SDEC/GP),40-64,Respiratory,N22,2024-04-06,1,5.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,1,0
+44174,LFH,2024-04-01,20,Emergency direct (SDEC/GP),40-64,General Surgery,N32,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44175,LFH,2024-04-01,10,Emergency direct (SDEC/GP),40-64,Stroke,N26,2024-04-08,1,7.0,1,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44176,LFH,2024-04-01,10,Emergency direct (SDEC/GP),18-39,Gastroenterology,N24,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44177,LFH,2024-04-01,11,Emergency direct (SDEC/GP),40-64,General Surgery,N26,2024-04-01,1,0.0,0,0,1,2024-04-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44178,LFH,2024-04-01,14,Emergency direct (SDEC/GP),40-64,General Surgery,N22,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44179,LFH,2024-04-01,8,Elective,0-17,General Surgery,N18,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44180,LFH,2024-04-01,8,Elective,18-39,General Surgery,N20,2024-04-14,1,13.0,1,0,0,2024-04-14,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44181,LFH,2024-04-01,8,Elective,18-39,Trauma & Orthopaedics,N22,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44182,LFH,2024-04-01,8,Elective,65-79,General Surgery,N21,2024-04-05,1,4.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,1
+44183,LFH,2024-04-01,8,Elective,80+,General Surgery,N22,2024-04-08,1,7.0,1,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44184,LFH,2024-04-01,8,Elective,40-64,Gastroenterology,N22,2024-04-02,1,1.0,0,0,0,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44185,LFH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N25,2024-04-03,1,2.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,1
+44186,LFH,2024-04-01,8,Elective,65-79,General Surgery,N25,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44187,LFH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N25,2024-04-15,1,14.0,1,0,0,2024-04-02,1,13.0,1,7-13 days,4,P2 rehab / community bed,0,0,0
+44188,LFH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N25,2024-04-04,1,3.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44189,LFH,2024-04-01,8,Elective,65-79,Trauma & Orthopaedics,N22,2024-04-04,1,3.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44190,TGH,2024-04-02,15,Emergency via ED,40-64,General Surgery,N11,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P1 home with support,1,0,1
+44191,TGH,2024-04-03,9,Emergency via ED,40-64,Respiratory,N12,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44192,TGH,2024-04-02,20,Emergency via ED,40-64,General Surgery,N11,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44193,TGH,2024-04-03,4,Emergency via ED,80+,Care of Older People,N15,2024-04-08,1,5.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,1
+44194,TGH,2024-04-02,21,Emergency via ED,65-79,Respiratory,N05,2024-05-10,1,38.0,1,1,0,2024-05-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44195,TGH,2024-04-02,22,Emergency via ED,80+,Care of Older People,N05,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,1,0,0
+44196,TGH,2024-04-02,15,Emergency via ED,65-79,Cardiology,N12,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P1 home with support,1,1,0
+44197,TGH,2024-04-02,21,Emergency via ED,0-17,Paediatrics,N11,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44198,TGH,2024-04-03,4,Emergency via ED,40-64,General Surgery,N13,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44199,TGH,2024-04-02,19,Emergency via ED,40-64,Stroke,N13,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44200,TGH,2024-04-02,23,Emergency via ED,65-79,Care of Older People,N25,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44201,TGH,2024-04-03,22,Emergency via ED,65-79,Stroke,N14,2024-04-18,1,15.0,1,0,0,2024-04-13,1,5.0,1,4-6 days,3,P2 rehab / community bed,0,0,0
+44202,TGH,2024-04-02,15,Emergency via ED,80+,Care of Older People,N08,2024-05-02,1,30.0,1,1,0,2024-04-29,1,3.0,1,1-3 days,2,P2 rehab / community bed,0,0,0
+44203,TGH,2024-04-02,20,Emergency via ED,80+,Care of Older People,N15,2024-04-26,1,24.0,1,1,0,2024-04-26,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44204,TGH,2024-04-03,2,Emergency via ED,80+,Respiratory,N12,2024-04-09,1,6.0,0,0,0,,1,,0,,0,Died in hospital,0,0,0
+44205,TGH,2024-04-02,14,Emergency via ED,0-17,Paediatrics,N04,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44206,TGH,2024-04-02,10,Emergency via ED,80+,Respiratory,N12,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44207,TGH,2024-04-02,17,Emergency via ED,65-79,Acute & General Medicine,N03,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44208,TGH,2024-04-02,21,Emergency via ED,80+,Care of Older People,N14,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44209,TGH,2024-04-03,8,Emergency via ED,80+,General Surgery,N05,2024-04-09,1,6.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44210,TGH,2024-04-02,12,Emergency via ED,40-64,Trauma & Orthopaedics,N12,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44211,TGH,2024-04-02,8,Emergency via ED,80+,Care of Older People,N14,2024-05-01,1,29.0,1,1,0,2024-05-01,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44212,TGH,2024-04-03,0,Emergency via ED,80+,Acute & General Medicine,N11,2024-04-22,1,19.0,1,0,0,2024-04-20,1,2.0,1,1-3 days,2,P1 home with support,0,0,0
+44213,TGH,2024-04-03,4,Emergency via ED,65-79,Cardiology,N05,2024-04-20,1,17.0,1,0,0,2024-04-19,1,1.0,1,1-3 days,2,P1 home with support,0,1,0
+44214,TGH,2024-04-03,0,Emergency via ED,40-64,General Surgery,N11,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44215,TGH,2024-04-02,23,Emergency via ED,40-64,Respiratory,N09,2024-04-13,1,11.0,1,0,0,2024-04-07,1,6.0,1,4-6 days,3,P1 home with support,0,1,0
+44216,TGH,2024-04-02,14,Emergency via ED,65-79,Respiratory,N12,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P1 home with support,1,0,0
+44217,TGH,2024-04-03,18,Emergency via ED,65-79,Respiratory,N13,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44218,TGH,2024-04-03,0,Emergency via ED,65-79,Gastroenterology,N15,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44219,TGH,2024-04-02,16,Emergency via ED,40-64,Acute & General Medicine,N11,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44220,TGH,2024-04-03,9,Emergency via ED,65-79,Respiratory,N13,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P1 home with support,0,1,0
+44221,TGH,2024-04-02,13,Emergency via ED,80+,Cardiology,N11,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44222,TGH,2024-04-02,18,Emergency via ED,18-39,Acute & General Medicine,N11,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44223,TGH,2024-04-03,1,Emergency via ED,65-79,Gastroenterology,N05,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44224,TGH,2024-04-02,23,Emergency via ED,65-79,Trauma & Orthopaedics,N03,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44225,TGH,2024-04-03,4,Emergency via ED,18-39,Acute & General Medicine,N08,2024-04-04,1,1.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44226,TGH,2024-04-03,10,Emergency via ED,40-64,Respiratory,N30,2024-04-15,1,12.0,1,0,0,2024-04-15,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44227,TGH,2024-04-03,5,Emergency via ED,40-64,Gastroenterology,N13,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,1
+44228,TGH,2024-04-02,21,Emergency via ED,80+,Care of Older People,N03,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44229,TGH,2024-04-02,20,Emergency via ED,0-17,Paediatrics,N11,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44230,TGH,2024-04-03,8,Emergency via ED,65-79,Care of Older People,N13,2024-04-11,1,8.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44231,TGH,2024-04-03,4,Emergency via ED,40-64,General Surgery,N15,2024-04-07,1,4.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44232,TGH,2024-04-03,7,Emergency via ED,40-64,Acute & General Medicine,N12,2024-04-07,1,4.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44233,TGH,2024-04-02,12,Emergency via ED,80+,Respiratory,N12,2024-04-24,1,22.0,1,1,0,2024-04-10,1,14.0,1,14-20 days,5,P2 rehab / community bed,0,0,0
+44234,TGH,2024-04-02,12,Emergency via ED,40-64,General Surgery,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44235,TGH,2024-04-02,23,Emergency via ED,80+,Respiratory,N13,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44236,TGH,2024-04-03,7,Emergency via ED,80+,Gastroenterology,N11,2024-04-16,1,13.0,1,0,0,2024-04-06,1,10.0,1,7-13 days,4,P1 home with support,0,0,1
+44237,TGH,2024-04-03,5,Emergency via ED,80+,Care of Older People,N11,2024-05-03,1,30.0,1,1,0,,1,,0,,0,Died in hospital,0,0,0
+44238,TGH,2024-04-03,18,Emergency via ED,65-79,General Surgery,N04,2024-04-04,1,1.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44239,TGH,2024-04-03,3,Emergency via ED,80+,Urology,N04,2024-04-14,1,11.0,1,0,0,,1,,0,,0,Died in hospital,0,1,0
+44240,TGH,2024-04-03,4,Emergency via ED,65-79,General Surgery,N10,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44241,TGH,2024-04-03,8,Emergency via ED,80+,Care of Older People,N13,2024-04-19,1,16.0,1,0,0,2024-04-19,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44242,TGH,2024-04-03,18,Emergency via ED,80+,Trauma & Orthopaedics,N03,2024-04-08,1,5.0,0,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,1
+44243,TGH,2024-04-03,5,Emergency via ED,40-64,Stroke,N09,2024-04-25,1,22.0,1,1,0,2024-04-25,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44244,TGH,2024-04-02,9,Emergency via ED,0-17,Paediatrics,N13,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44245,TGH,2024-04-03,0,Emergency via ED,65-79,General Surgery,N12,2024-04-08,1,5.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44246,TGH,2024-04-03,7,Emergency via ED,18-39,Acute & General Medicine,N36,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44247,TGH,2024-04-02,17,Emergency via ED,65-79,General Surgery,N07,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P1 home with support,0,1,0
+44248,TGH,2024-04-03,7,Emergency via ED,18-39,General Surgery,N11,2024-04-10,1,7.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44249,TGH,2024-04-02,19,Emergency via ED,65-79,Respiratory,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44250,TGH,2024-04-02,16,Emergency via ED,80+,Care of Older People,N13,2024-04-15,1,13.0,1,0,0,2024-04-15,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44251,TGH,2024-04-02,18,Emergency via ED,18-39,General Surgery,N11,2024-04-09,1,7.0,1,0,0,2024-04-08,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44252,LFH,2024-04-03,12,Emergency via ED,65-79,Respiratory,N05,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44253,LFH,2024-04-02,23,Emergency via ED,40-64,Acute & General Medicine,N23,2024-04-08,1,6.0,0,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44254,LFH,2024-04-02,19,Emergency via ED,65-79,Acute & General Medicine,N24,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44255,LFH,2024-04-02,21,Emergency via ED,40-64,Stroke,N23,2024-04-12,1,10.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44256,LFH,2024-04-02,18,Emergency via ED,80+,Respiratory,N25,2024-04-12,1,10.0,1,0,0,2024-04-08,1,4.0,1,4-6 days,3,P1 home with support,0,0,0
+44257,LFH,2024-04-03,17,Emergency via ED,18-39,General Surgery,N20,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44258,LFH,2024-04-02,22,Emergency via ED,80+,General Surgery,N19,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44259,LFH,2024-04-03,1,Emergency via ED,80+,General Surgery,N22,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44260,LFH,2024-04-02,18,Emergency via ED,80+,Respiratory,N25,2024-04-19,1,17.0,1,0,0,2024-04-17,1,2.0,1,1-3 days,2,P2 rehab / community bed,0,0,0
+44261,LFH,2024-04-03,0,Emergency via ED,80+,Stroke,N24,2024-05-06,1,33.0,1,1,0,2024-05-04,1,2.0,1,1-3 days,2,P1 home with support,0,0,0
+44262,LFH,2024-04-02,12,Emergency via ED,18-39,Urology,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44263,LFH,2024-04-03,0,Emergency via ED,80+,Respiratory,N22,2024-04-13,1,10.0,1,0,0,2024-04-13,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,1,0
+44264,LFH,2024-04-02,10,Emergency via ED,80+,Acute & General Medicine,N25,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44265,LFH,2024-04-03,0,Emergency via ED,80+,Care of Older People,N25,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44266,LFH,2024-04-02,20,Emergency via ED,0-17,Paediatrics,N22,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44267,LFH,2024-04-03,11,Emergency via ED,80+,General Surgery,N22,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44268,LFH,2024-04-02,11,Emergency via ED,40-64,Acute & General Medicine,N13,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44269,LFH,2024-04-02,15,Emergency via ED,0-17,Paediatrics,N24,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44270,LFH,2024-04-02,14,Emergency via ED,80+,Care of Older People,N23,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44271,LFH,2024-04-02,16,Emergency via ED,0-17,Paediatrics,N22,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44272,LFH,2024-04-03,4,Emergency via ED,40-64,General Surgery,N22,2024-04-08,1,5.0,0,0,0,2024-04-07,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44273,LFH,2024-04-02,12,Emergency via ED,80+,Respiratory,N23,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44274,LFH,2024-04-02,13,Emergency via ED,65-79,Care of Older People,N35,2024-04-11,1,9.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44275,LFH,2024-04-02,18,Emergency via ED,40-64,General Surgery,N20,2024-04-09,1,7.0,1,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44276,LFH,2024-04-02,17,Emergency via ED,0-17,Paediatrics,N22,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44277,LFH,2024-04-02,22,Emergency via ED,65-79,Gastroenterology,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44278,LFH,2024-04-02,16,Emergency via ED,40-64,General Surgery,N24,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44279,LFH,2024-04-02,18,Emergency via ED,80+,Trauma & Orthopaedics,N25,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,0,0,1
+44280,LFH,2024-04-02,14,Emergency via ED,65-79,General Surgery,N25,2024-04-17,1,15.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44281,LFH,2024-04-03,7,Emergency via ED,80+,Trauma & Orthopaedics,N32,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44282,LFH,2024-04-02,20,Emergency via ED,40-64,Respiratory,N22,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44283,LFH,2024-04-02,22,Emergency via ED,0-17,Paediatrics,N20,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44284,LFH,2024-04-02,12,Emergency via ED,40-64,Cardiology,N25,2024-04-10,1,8.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44285,LFH,2024-04-02,12,Emergency via ED,65-79,Acute & General Medicine,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44286,LFH,2024-04-03,14,Emergency via ED,80+,Gastroenterology,N25,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44287,LFH,2024-04-02,22,Emergency via ED,18-39,Gastroenterology,N19,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44288,LFH,2024-04-02,15,Emergency via ED,80+,Stroke,N23,2024-04-24,1,22.0,1,1,0,2024-04-24,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44289,LFH,2024-04-02,19,Emergency via ED,65-79,Respiratory,N23,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44290,LFH,2024-04-03,6,Emergency via ED,18-39,Acute & General Medicine,N25,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44291,LFH,2024-04-03,0,Emergency via ED,65-79,Care of Older People,N22,2024-04-16,1,13.0,1,0,0,2024-04-16,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44292,TGH,2024-04-02,11,Emergency via ED,40-64,Acute & General Medicine,N26,2024-04-07,1,5.0,0,0,0,2024-04-04,1,3.0,1,1-3 days,2,P0 home (no new support),0,1,0
+44293,TGH,2024-04-02,20,Emergency direct (SDEC/GP),80+,Care of Older People,N03,2024-04-25,1,23.0,1,1,0,2024-04-21,1,4.0,1,4-6 days,3,P2 rehab / community bed,1,0,1
+44294,TGH,2024-04-02,14,Emergency direct (SDEC/GP),80+,Trauma & Orthopaedics,N11,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44295,TGH,2024-04-02,15,Emergency direct (SDEC/GP),18-39,General Surgery,N05,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44296,TGH,2024-04-02,15,Emergency direct (SDEC/GP),40-64,Cardiology,N30,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44297,TGH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Respiratory,N08,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44298,TGH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Cardiology,N11,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44299,TGH,2024-04-02,15,Emergency direct (SDEC/GP),0-17,Paediatrics,N13,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44300,TGH,2024-04-02,20,Emergency direct (SDEC/GP),80+,Care of Older People,N11,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44301,TGH,2024-04-02,11,Emergency direct (SDEC/GP),80+,Care of Older People,N11,2024-04-13,1,11.0,1,0,0,2024-04-11,1,2.0,1,1-3 days,2,P1 home with support,0,1,0
+44302,TGH,2024-04-02,16,Emergency direct (SDEC/GP),65-79,General Surgery,N10,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44303,TGH,2024-04-02,10,Emergency direct (SDEC/GP),40-64,Acute & General Medicine,N14,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44304,TGH,2024-04-02,11,Emergency direct (SDEC/GP),18-39,Acute & General Medicine,N01,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44305,TGH,2024-04-02,9,Emergency direct (SDEC/GP),18-39,Trauma & Orthopaedics,N03,2024-04-08,1,6.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44306,TGH,2024-04-02,12,Emergency direct (SDEC/GP),18-39,General Surgery,N11,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44307,TGH,2024-04-02,19,Emergency direct (SDEC/GP),80+,Care of Older People,N14,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44308,TGH,2024-04-02,18,Emergency direct (SDEC/GP),40-64,Stroke,N06,2024-04-03,1,1.0,0,0,0,2024-04-02,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,1
+44309,TGH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Cardiology,N03,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44310,TGH,2024-04-02,14,Emergency direct (SDEC/GP),40-64,Trauma & Orthopaedics,N03,2024-04-02,1,0.0,0,0,1,,1,,0,,0,Died in hospital,0,0,0
+44311,TGH,2024-04-02,16,Emergency direct (SDEC/GP),65-79,Trauma & Orthopaedics,N13,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44312,TGH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N10,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44313,TGH,2024-04-02,8,Elective,80+,General Surgery,N33,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44314,TGH,2024-04-02,8,Elective,40-64,General Surgery,N12,2024-04-08,1,6.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44315,TGH,2024-04-02,8,Elective,40-64,Urology,N03,2024-04-06,1,4.0,0,0,0,2024-04-03,1,3.0,1,1-3 days,2,P1 home with support,0,1,0
+44316,TGH,2024-04-02,8,Elective,40-64,General Surgery,N05,2024-04-13,1,11.0,1,0,0,2024-04-04,1,9.0,1,7-13 days,4,P2 rehab / community bed,0,1,0
+44317,TGH,2024-04-02,8,Elective,40-64,Urology,N11,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44318,TGH,2024-04-02,8,Elective,18-39,Gastroenterology,N13,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44319,TGH,2024-04-02,8,Elective,18-39,Cardiology,N04,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44320,TGH,2024-04-02,8,Elective,65-79,Urology,N13,2024-04-08,1,6.0,0,0,0,2024-04-04,1,4.0,1,4-6 days,3,P0 home (no new support),0,0,0
+44321,TGH,2024-04-02,8,Elective,40-64,General Surgery,N14,2024-04-08,1,6.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44322,TGH,2024-04-02,8,Elective,65-79,Cardiology,N12,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44323,TGH,2024-04-02,8,Elective,18-39,Gastroenterology,N05,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44324,TGH,2024-04-02,8,Elective,65-79,Urology,N13,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44325,TGH,2024-04-02,8,Elective,0-17,General Surgery,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,1
+44326,TGH,2024-04-02,8,Elective,40-64,General Surgery,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44327,TGH,2024-04-02,8,Elective,40-64,Gastroenterology,N15,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44328,TGH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N12,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44329,TGH,2024-04-02,8,Elective,18-39,Trauma & Orthopaedics,N09,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44330,TGH,2024-04-02,8,Elective,80+,Gastroenterology,N12,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44331,TGH,2024-04-02,8,Elective,80+,General Surgery,N03,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44332,TGH,2024-04-02,8,Elective,65-79,General Surgery,N12,2024-04-04,1,2.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44333,TGH,2024-04-02,8,Elective,65-79,General Surgery,N11,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44334,TGH,2024-04-02,8,Elective,40-64,General Surgery,N03,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44335,TGH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44336,TGH,2024-04-02,8,Elective,40-64,General Surgery,N11,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44337,LFH,2024-04-02,11,Emergency direct (SDEC/GP),80+,Respiratory,N25,2024-04-15,1,13.0,1,0,0,2024-04-13,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44338,LFH,2024-04-02,13,Emergency direct (SDEC/GP),18-39,Respiratory,N22,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44339,LFH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Gastroenterology,N22,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44340,LFH,2024-04-02,10,Emergency direct (SDEC/GP),18-39,Gastroenterology,N25,2024-04-08,1,6.0,0,0,0,2024-04-05,1,3.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44341,LFH,2024-04-02,19,Emergency direct (SDEC/GP),40-64,General Surgery,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44342,LFH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Acute & General Medicine,N22,2024-04-25,1,23.0,1,1,0,2024-04-24,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44343,LFH,2024-04-02,17,Emergency direct (SDEC/GP),80+,Care of Older People,N23,2024-04-08,1,6.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P3 care home,0,0,0
+44344,LFH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Acute & General Medicine,N25,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44345,LFH,2024-04-02,12,Emergency direct (SDEC/GP),80+,Gastroenterology,N23,2024-04-10,1,8.0,1,0,0,2024-04-05,1,5.0,1,4-6 days,3,P2 rehab / community bed,0,0,0
+44346,LFH,2024-04-02,13,Emergency direct (SDEC/GP),40-64,Gastroenterology,N28,2024-04-29,1,27.0,1,1,0,2024-04-22,1,7.0,1,7-13 days,4,P1 home with support,0,0,0
+44347,LFH,2024-04-02,12,Emergency direct (SDEC/GP),65-79,Acute & General Medicine,N17,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44348,LFH,2024-04-02,11,Emergency direct (SDEC/GP),40-64,Gastroenterology,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44349,LFH,2024-04-02,9,Emergency direct (SDEC/GP),40-64,Trauma & Orthopaedics,N22,2024-04-02,1,0.0,0,0,1,2024-04-02,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44350,LFH,2024-04-02,8,Elective,65-79,General Surgery,N17,2024-04-06,1,4.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,1
+44351,LFH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N21,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44352,LFH,2024-04-02,8,Elective,65-79,Urology,N22,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44353,LFH,2024-04-02,8,Elective,80+,Gastroenterology,N22,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44354,LFH,2024-04-02,8,Elective,65-79,General Surgery,N27,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44355,LFH,2024-04-02,8,Elective,40-64,Trauma & Orthopaedics,N27,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,1,0
+44356,LFH,2024-04-02,8,Elective,18-39,Trauma & Orthopaedics,N25,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44357,LFH,2024-04-02,8,Elective,40-64,Trauma & Orthopaedics,N25,2024-04-05,1,3.0,0,0,0,2024-04-04,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44358,LFH,2024-04-02,8,Elective,18-39,General Surgery,N25,2024-04-07,1,5.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44359,LFH,2024-04-02,8,Elective,40-64,Trauma & Orthopaedics,N25,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44360,LFH,2024-04-02,8,Elective,65-79,General Surgery,N27,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44361,LFH,2024-04-02,8,Elective,40-64,Cardiology,N27,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44362,LFH,2024-04-02,8,Elective,40-64,General Surgery,N31,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44363,LFH,2024-04-02,8,Elective,80+,Gastroenterology,N25,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44364,LFH,2024-04-02,8,Elective,65-79,General Surgery,N22,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44365,LFH,2024-04-02,8,Elective,80+,Trauma & Orthopaedics,N22,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44366,LFH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N22,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44367,LFH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N25,2024-04-05,1,3.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44368,LFH,2024-04-02,8,Elective,40-64,Trauma & Orthopaedics,N22,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44369,LFH,2024-04-02,8,Elective,65-79,Trauma & Orthopaedics,N25,2024-04-03,1,1.0,0,0,0,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44370,LFH,2024-04-02,8,Elective,40-64,General Surgery,N25,2024-04-04,1,2.0,0,0,0,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44371,TGH,2024-04-04,2,Emergency via ED,40-64,Cardiology,N08,2024-04-10,1,6.0,0,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44372,TGH,2024-04-04,18,Emergency via ED,80+,Stroke,N13,2024-05-03,1,29.0,1,1,0,2024-04-24,1,9.0,1,7-13 days,4,P2 rehab / community bed,0,0,0
+44373,TGH,2024-04-03,17,Emergency via ED,80+,Care of Older People,N11,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44374,TGH,2024-04-03,23,Emergency via ED,80+,Trauma & Orthopaedics,N11,2024-04-28,1,25.0,1,1,0,2024-04-28,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44375,TGH,2024-04-04,0,Emergency via ED,80+,Cardiology,N13,2024-04-08,1,4.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44376,TGH,2024-04-03,19,Emergency via ED,65-79,Acute & General Medicine,N13,2024-04-11,1,8.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44377,TGH,2024-04-03,7,Emergency via ED,40-64,Respiratory,N08,2024-04-11,1,8.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44378,TGH,2024-04-04,1,Emergency via ED,18-39,Acute & General Medicine,N32,2024-04-09,1,5.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44379,TGH,2024-04-03,20,Emergency via ED,65-79,Respiratory,N10,2024-04-17,1,14.0,1,0,0,2024-04-16,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44380,TGH,2024-04-03,11,Emergency via ED,0-17,Paediatrics,N05,2024-04-11,1,8.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44381,TGH,2024-04-03,17,Emergency via ED,80+,Care of Older People,N06,2024-05-20,1,47.0,1,1,0,2024-05-18,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44382,TGH,2024-04-04,5,Emergency via ED,65-79,Stroke,N11,2024-04-17,1,13.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P3 care home,0,0,0
+44383,TGH,2024-04-03,14,Emergency via ED,40-64,Acute & General Medicine,N08,2024-04-09,1,6.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44384,TGH,2024-04-03,18,Emergency via ED,40-64,Respiratory,N13,2024-04-09,1,6.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44385,TGH,2024-04-04,0,Emergency via ED,80+,Respiratory,N30,2024-04-17,1,13.0,1,0,0,2024-04-07,1,10.0,1,7-13 days,4,P3 care home,1,0,0
+44386,TGH,2024-04-03,5,Emergency via ED,65-79,Care of Older People,N08,2024-04-17,1,14.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44387,TGH,2024-04-03,8,Emergency via ED,80+,Gastroenterology,N11,2024-04-08,1,5.0,0,0,0,,1,,0,,0,Died in hospital,0,0,0
+44388,TGH,2024-04-03,15,Emergency via ED,80+,Trauma & Orthopaedics,N02,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44389,TGH,2024-04-04,2,Emergency via ED,40-64,Gastroenterology,N08,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44390,TGH,2024-04-04,4,Emergency via ED,65-79,Acute & General Medicine,N13,2024-04-08,1,4.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44391,TGH,2024-04-03,19,Emergency via ED,40-64,Stroke,N13,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44392,TGH,2024-04-04,1,Emergency via ED,65-79,Care of Older People,N11,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44393,TGH,2024-04-03,20,Emergency via ED,65-79,Stroke,N11,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44394,TGH,2024-04-03,11,Emergency via ED,0-17,Paediatrics,N13,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44395,TGH,2024-04-03,18,Emergency via ED,0-17,Paediatrics,N11,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44396,TGH,2024-04-04,1,Emergency via ED,40-64,Acute & General Medicine,N11,2024-04-08,1,4.0,0,0,0,2024-04-07,1,1.0,1,1-3 days,2,P1 home with support,0,0,0
+44397,TGH,2024-04-03,19,Emergency via ED,80+,General Surgery,N01,2024-04-13,1,10.0,1,0,0,2024-04-13,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44398,TGH,2024-04-03,14,Emergency via ED,65-79,Trauma & Orthopaedics,N05,2024-04-10,1,7.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44399,TGH,2024-04-03,3,Emergency via ED,0-17,Paediatrics,N12,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44400,TGH,2024-04-03,21,Emergency via ED,40-64,Respiratory,N03,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44401,TGH,2024-04-03,19,Emergency via ED,40-64,Acute & General Medicine,N03,2024-04-08,1,5.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44402,TGH,2024-04-03,3,Emergency via ED,80+,Stroke,N15,2024-04-08,1,5.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44403,TGH,2024-04-03,22,Emergency via ED,18-39,Trauma & Orthopaedics,N03,2024-04-06,1,3.0,0,0,0,2024-04-06,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44404,TGH,2024-04-04,8,Emergency via ED,18-39,General Surgery,N13,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44405,TGH,2024-04-04,2,Emergency via ED,40-64,Respiratory,N05,2024-04-07,1,3.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44406,TGH,2024-04-04,7,Emergency via ED,80+,Trauma & Orthopaedics,N13,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44407,TGH,2024-04-04,23,Emergency via ED,80+,Care of Older People,N03,2024-04-27,1,23.0,1,1,0,2024-04-20,1,7.0,1,7-13 days,4,P1 home with support,1,1,0
+44408,TGH,2024-04-03,12,Emergency via ED,80+,Care of Older People,N08,2024-05-13,1,40.0,1,1,0,2024-05-12,1,1.0,1,1-3 days,2,P1 home with support,0,0,0
+44409,TGH,2024-04-03,14,Emergency via ED,0-17,Paediatrics,N12,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44410,TGH,2024-04-03,14,Emergency via ED,40-64,General Surgery,N04,2024-04-09,1,6.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44411,TGH,2024-04-03,6,Emergency via ED,40-64,General Surgery,N08,2024-04-07,1,4.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44412,TGH,2024-04-03,11,Emergency via ED,18-39,General Surgery,N07,2024-04-10,1,7.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44413,TGH,2024-04-03,9,Emergency via ED,18-39,Acute & General Medicine,N33,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44414,TGH,2024-04-03,17,Emergency via ED,40-64,Respiratory,N03,2024-04-09,1,6.0,0,0,0,2024-04-09,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44415,TGH,2024-04-04,14,Emergency via ED,18-39,Acute & General Medicine,N11,2024-05-08,1,34.0,1,1,0,,0,,0,,0,P2 rehab / community bed,0,0,0
+44416,TGH,2024-04-03,5,Emergency via ED,40-64,Acute & General Medicine,N13,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44417,TGH,2024-04-04,9,Emergency via ED,65-79,Care of Older People,N13,2024-04-17,1,13.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44418,TGH,2024-04-04,18,Emergency via ED,65-79,Cardiology,N03,2024-04-05,1,1.0,0,0,0,2024-04-04,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44419,TGH,2024-04-04,4,Emergency via ED,65-79,Care of Older People,N35,2024-04-10,1,6.0,0,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P1 home with support,0,0,0
+44420,TGH,2024-04-03,12,Emergency via ED,80+,Stroke,N03,2024-04-17,1,14.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P0 home (no new support),1,0,0
+44421,LFH,2024-04-04,1,Emergency via ED,80+,Care of Older People,N27,2024-04-22,1,18.0,1,0,0,2024-04-21,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44422,LFH,2024-04-04,7,Emergency via ED,40-64,Gastroenterology,N20,2024-04-08,1,4.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44423,LFH,2024-04-04,3,Emergency via ED,65-79,Acute & General Medicine,N20,2024-04-29,1,25.0,1,1,0,2024-04-28,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44424,LFH,2024-04-03,21,Emergency via ED,80+,Cardiology,N25,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44425,LFH,2024-04-03,9,Emergency via ED,80+,Care of Older People,N21,2024-04-25,1,22.0,1,1,0,2024-04-24,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44426,LFH,2024-04-04,5,Emergency via ED,65-79,Trauma & Orthopaedics,N33,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44427,LFH,2024-04-03,19,Emergency via ED,40-64,Acute & General Medicine,N26,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44428,LFH,2024-04-03,22,Emergency via ED,65-79,Acute & General Medicine,N23,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44429,LFH,2024-04-04,2,Emergency via ED,80+,Care of Older People,N25,2024-04-23,1,19.0,1,0,0,2024-04-12,1,11.0,1,7-13 days,4,P1 home with support,0,0,1
+44430,LFH,2024-04-04,12,Emergency via ED,40-64,Trauma & Orthopaedics,N21,2024-04-12,1,8.0,1,0,0,2024-04-12,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44431,LFH,2024-04-03,14,Emergency via ED,40-64,Trauma & Orthopaedics,N25,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44432,LFH,2024-04-04,14,Emergency via ED,80+,Care of Older People,N22,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44433,LFH,2024-04-04,3,Emergency via ED,65-79,Acute & General Medicine,N23,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44434,LFH,2024-04-03,13,Emergency via ED,80+,Respiratory,N25,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44435,LFH,2024-04-03,20,Emergency via ED,80+,Care of Older People,N18,2024-04-17,1,14.0,1,0,0,,0,,0,,0,P1 home with support,0,0,0
+44436,LFH,2024-04-04,9,Emergency via ED,0-17,Paediatrics,N19,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44437,LFH,2024-04-03,19,Emergency via ED,65-79,Respiratory,N25,2024-04-16,1,13.0,1,0,0,2024-04-16,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44438,LFH,2024-04-03,23,Emergency via ED,65-79,Acute & General Medicine,N28,2024-04-24,1,21.0,1,1,0,2024-04-23,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44439,LFH,2024-04-04,5,Emergency via ED,80+,Acute & General Medicine,N25,2024-04-04,1,0.0,0,0,1,2024-04-04,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44440,LFH,2024-04-03,22,Emergency via ED,0-17,Paediatrics,N26,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44441,LFH,2024-04-04,3,Emergency via ED,65-79,Acute & General Medicine,N22,2024-04-04,1,0.0,0,0,1,,1,,0,,0,Died in hospital,0,0,0
+44442,LFH,2024-04-03,4,Emergency via ED,80+,Gastroenterology,N21,2024-04-07,1,4.0,0,0,0,2024-04-07,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44443,LFH,2024-04-04,6,Emergency via ED,65-79,General Surgery,N20,2024-04-08,1,4.0,0,0,0,2024-04-08,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44444,LFH,2024-04-03,12,Emergency via ED,80+,Stroke,N25,2024-05-11,1,38.0,1,1,0,2024-04-29,1,12.0,1,7-13 days,4,P2 rehab / community bed,1,1,1
+44445,LFH,2024-04-03,7,Emergency via ED,65-79,Gastroenterology,N23,2024-04-15,1,12.0,1,0,0,2024-04-14,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,0
+44446,LFH,2024-04-03,23,Emergency via ED,80+,Urology,N17,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44447,LFH,2024-04-04,7,Emergency via ED,65-79,Care of Older People,N19,2024-04-18,1,14.0,1,0,0,2024-04-14,1,4.0,1,4-6 days,3,P2 rehab / community bed,1,0,0
+44448,LFH,2024-04-03,18,Emergency via ED,80+,Cardiology,N28,2024-04-12,1,9.0,1,0,0,2024-04-09,1,3.0,1,1-3 days,2,P1 home with support,0,0,0
+44449,LFH,2024-04-04,12,Emergency via ED,40-64,Stroke,N23,2024-04-08,1,4.0,0,0,0,2024-04-06,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44450,LFH,2024-04-04,8,Emergency via ED,65-79,Acute & General Medicine,N25,2024-04-15,1,11.0,1,0,0,2024-04-14,1,1.0,1,1-3 days,2,P0 home (no new support),0,0,1
+44451,LFH,2024-04-03,23,Emergency via ED,80+,Care of Older People,N25,2024-04-17,1,14.0,1,0,0,2024-04-17,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44452,LFH,2024-04-03,19,Emergency via ED,80+,Care of Older People,N02,2024-04-15,1,12.0,1,0,0,2024-04-13,1,2.0,1,1-3 days,2,P1 home with support,0,0,0
+44453,LFH,2024-04-04,3,Emergency via ED,80+,Care of Older People,N22,2024-04-11,1,7.0,1,0,0,2024-04-11,1,0.0,0,Discharged on DRD,1,P2 rehab / community bed,1,0,0
+44454,LFH,2024-04-03,22,Emergency via ED,40-64,Respiratory,N20,2024-04-04,1,1.0,0,0,0,,1,,0,,0,Died in hospital,1,0,0
+44455,TGH,2024-04-03,21,Emergency via ED,0-17,Paediatrics,N27,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44456,TGH,2024-04-03,15,Emergency direct (SDEC/GP),40-64,Cardiology,N14,2024-04-05,1,2.0,0,0,0,2024-04-05,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44457,TGH,2024-04-03,11,Emergency direct (SDEC/GP),80+,Stroke,N03,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44458,TGH,2024-04-03,16,Emergency direct (SDEC/GP),80+,Respiratory,N05,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44459,TGH,2024-04-03,9,Emergency direct (SDEC/GP),80+,Acute & General Medicine,N36,2024-04-09,1,6.0,0,0,0,,1,,0,,0,Died in hospital,0,0,0
+44460,TGH,2024-04-03,18,Emergency direct (SDEC/GP),40-64,Respiratory,N03,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44461,TGH,2024-04-03,11,Emergency direct (SDEC/GP),65-79,Stroke,N02,2024-04-10,1,7.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,1
+44462,TGH,2024-04-03,20,Emergency direct (SDEC/GP),65-79,Trauma & Orthopaedics,N03,2024-04-04,1,1.0,0,0,0,2024-04-03,1,1.0,1,1-3 days,2,P0 home (no new support),1,0,0
+44463,TGH,2024-04-03,20,Emergency direct (SDEC/GP),80+,Care of Older People,N13,2024-04-15,1,12.0,1,0,0,2024-04-13,1,2.0,1,1-3 days,2,P3 care home,0,0,0
+44464,TGH,2024-04-03,15,Emergency direct (SDEC/GP),40-64,General Surgery,N13,2024-04-11,1,8.0,1,0,0,2024-04-07,1,4.0,1,4-6 days,3,P1 home with support,0,0,0
+44465,TGH,2024-04-03,12,Emergency direct (SDEC/GP),65-79,Cardiology,N03,2024-04-11,1,8.0,1,0,0,2024-04-05,1,6.0,1,4-6 days,3,P2 rehab / community bed,0,0,0
+44466,TGH,2024-04-03,16,Emergency direct (SDEC/GP),40-64,Trauma & Orthopaedics,N05,2024-04-14,1,11.0,1,0,0,2024-04-14,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,1,0
+44467,TGH,2024-04-03,18,Emergency direct (SDEC/GP),65-79,Urology,N13,2024-04-10,1,7.0,1,0,0,2024-04-10,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44468,TGH,2024-04-03,9,Emergency direct (SDEC/GP),80+,Acute & General Medicine,N03,2024-04-03,1,0.0,0,0,1,2024-04-03,1,0.0,0,Discharged on DRD,1,P0 home (no new support),0,0,0
+44469,TGH,2024-04-03,14,Emergency direct (SDEC/GP),80+,General Surgery,N03,2024-04-11,1,8.0,1,0,0,2024-04-09,1,2.0,1,1-3 days,2,P0 home (no new support),0,0,0

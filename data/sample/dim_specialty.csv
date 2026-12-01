@@ -1,0 +1,11 @@
+specialty,specialty_short,division,specialty_order
+Acute & General Medicine,Acute Med,Medicine,1
+Care of Older People,Older People,Medicine,2
+Respiratory,Respiratory,Medicine,3
+Cardiology,Cardiology,Medicine,4
+Gastroenterology,Gastro,Medicine,5
+Stroke,Stroke,Medicine,6
+General Surgery,Gen Surgery,Surgery,7
+Trauma & Orthopaedics,T&O,Surgery,8
+Urology,Urology,Surgery,9
+Paediatrics,Paediatrics,Women & Children,10

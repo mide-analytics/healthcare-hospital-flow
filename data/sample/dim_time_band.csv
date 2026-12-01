@@ -1,0 +1,10 @@
+time_band_id,time_band,time_band_group
+1,0-1 h,Within 4 hours
+2,1-2 h,Within 4 hours
+3,2-3 h,Within 4 hours
+4,3-4 h,Within 4 hours
+5,4-6 h,4-12 hours
+6,6-8 h,4-12 hours
+7,8-12 h,4-12 hours
+8,12-24 h,Over 12 hours
+9,24 h+,Over 12 hours

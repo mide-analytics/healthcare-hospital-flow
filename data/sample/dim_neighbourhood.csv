@@ -1,0 +1,38 @@
+nbh_code,neighbourhood,home_site,latitude,longitude,population,imd_decile,settlement,imd_quintile,imd_quintile_order,core20
+N01,Hollystead,TGH,51.4842,-0.8838,6285,1.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N02,Churchcombe,TGH,51.442,-1.0584,6774,2.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N03,Brookley,TGH,51.4556,-1.0146,15266,2.0,Urban,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N04,Kingsdene,TGH,51.3688,-0.9265,7025,9.0,Town & rural,Q5 (least deprived),5,Other areas
+N05,Ferndene,TGH,51.4767,-1.0567,11634,7.0,Town & rural,Q4,4,Other areas
+N06,Beechgate,TGH,51.538,-1.017,9616,5.0,Town & rural,Q3,3,Other areas
+N07,Fernmead,TGH,51.4984,-1.0646,9733,5.0,Town & rural,Q3,3,Other areas
+N08,Fernworth,TGH,51.4927,-0.9822,10943,6.0,Urban,Q3,3,Other areas
+N09,Beechhurst,TGH,51.5333,-0.9806,17144,8.0,Town & rural,Q4,4,Other areas
+N10,Lindenworth,TGH,51.4282,-0.8271,12891,8.0,Town & rural,Q4,4,Other areas
+N11,Oakhurst,TGH,51.4726,-0.9654,17308,4.0,Urban,Q2,2,Other areas
+N12,Elmfield,TGH,51.4339,-0.9229,13217,6.0,Urban,Q3,3,Other areas
+N13,Beechstead,TGH,51.4716,-1.0038,16260,3.0,Urban,Q2,2,Other areas
+N14,Willowbridge,TGH,51.4177,-0.8961,13021,9.0,Town & rural,Q5 (least deprived),5,Other areas
+N15,Kingsgate,TGH,51.5158,-0.8604,11570,10.0,Town & rural,Q5 (least deprived),5,Other areas
+N16,Willowcombe,TGH,51.382,-1.0464,9869,4.0,Town & rural,Q2,2,Other areas
+N17,Lindenhurst,LFH,51.4882,-1.3911,9383,1.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N18,Abbotshurst,LFH,51.3942,-1.4498,5859,2.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N19,Abbotscombe,LFH,51.4251,-1.4536,6994,8.0,Town & rural,Q4,4,Other areas
+N20,Castleworth,LFH,51.3812,-1.1751,15836,5.0,Town & rural,Q3,3,Other areas
+N21,Thorndene,LFH,51.4257,-1.1794,10015,6.0,Town & rural,Q3,3,Other areas
+N22,Ferngate,LFH,51.3597,-1.3225,12089,1.0,Urban,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N23,Brambleworth,LFH,51.4411,-1.2557,10092,9.0,Town & rural,Q5 (least deprived),5,Other areas
+N24,Millcombe,LFH,51.3483,-1.2197,11940,9.0,Town & rural,Q5 (least deprived),5,Other areas
+N25,Pondfield,LFH,51.4328,-1.3324,16632,4.0,Urban,Q2,2,Other areas
+N26,Beechwick,LFH,51.4548,-1.3567,7193,9.0,Town & rural,Q5 (least deprived),5,Other areas
+N27,Abbotsworth,LFH,51.4725,-1.3874,9488,7.0,Town & rural,Q4,4,Other areas
+N28,Brookcombe,LFH,51.474,-1.3701,9202,7.0,Town & rural,Q4,4,Other areas
+N29,Orchardfield,FCH,51.5974,-1.0649,7397,1.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N30,Millstead,FCH,51.5409,-1.0366,5972,2.0,Town & rural,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N31,Hazelford,FCH,51.5174,-1.2792,9559,8.0,Town & rural,Q4,4,Other areas
+N32,Hazelcombe,FCH,51.4924,-1.2197,11373,8.0,Town & rural,Q4,4,Other areas
+N33,Hollyford,FCH,51.4721,-1.1172,9352,4.0,Town & rural,Q2,2,Other areas
+N34,Fernstead,FCH,51.6023,-1.1098,6730,7.0,Town & rural,Q4,4,Other areas
+N35,Oakmead,FCH,51.5595,-1.1141,14665,2.0,Urban,Q1 (most deprived),1,Core20 (IMD deciles 1-2)
+N36,Lindenbridge,FCH,51.5191,-0.9946,5692,6.0,Town & rural,Q3,3,Other areas
+N00,Not known,,,,0,,Not known,Not known,9,Not known

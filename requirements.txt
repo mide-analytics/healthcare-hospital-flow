@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0    # scripts/bi/design.py (page backgrounds and icons)
+lxml>=5.0       # optional: scripts/bi/validate_tableau.py and audit_tableau.py
+jsonschema>=4.0 # optional: scripts/bi/validate_powerbi.py

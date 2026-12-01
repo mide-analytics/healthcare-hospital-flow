@@ -1,0 +1,383 @@
+{
+ "fy": {
+  "2024/25": {
+   "att_per_day": 763.6,
+   "four_hour_all": 0.7192,
+   "four_hour_t1": 0.5561,
+   "twelve_hour_t1": 0.0995,
+   "admitted_4h_t1": 0.2532,
+   "non_admitted_4h_t1": 0.6342,
+   "handover_mean": 40.9,
+   "handover_over45": 0.2935,
+   "handover_over60": 0.1378,
+   "handover_within15": 0.169,
+   "handover_hours_lost_per_month": 1801.0,
+   "occupancy": 0.9432,
+   "nctr_per_day": 128.5,
+   "nctr_share": 0.1469,
+   "long_stay21_per_day": 91.0,
+   "dta_12h_per_month": 518.0
+  },
+  "2025/26": {
+   "att_per_day": 781.5,
+   "four_hour_all": 0.7392,
+   "four_hour_t1": 0.5859,
+   "twelve_hour_t1": 0.0879,
+   "admitted_4h_t1": 0.2702,
+   "non_admitted_4h_t1": 0.6663,
+   "handover_mean": 35.0,
+   "handover_over45": 0.2474,
+   "handover_over60": 0.0806,
+   "handover_within15": 0.1996,
+   "handover_hours_lost_per_month": 1419.0,
+   "occupancy": 0.9363,
+   "nctr_per_day": 117.1,
+   "nctr_share": 0.1356,
+   "long_stay21_per_day": 87.0,
+   "dta_12h_per_month": 442.0
+  },
+  "2026/27 YTD": {
+   "att_per_day": 808.2,
+   "four_hour_all": 0.7643,
+   "four_hour_t1": 0.6293,
+   "twelve_hour_t1": 0.0697,
+   "admitted_4h_t1": 0.2922,
+   "non_admitted_4h_t1": 0.7073,
+   "handover_mean": 31.2,
+   "handover_over45": 0.1949,
+   "handover_over60": 0.0598,
+   "handover_within15": 0.236,
+   "handover_hours_lost_per_month": 1187.0,
+   "occupancy": 0.925,
+   "nctr_per_day": 95.3,
+   "nctr_share": 0.1164,
+   "long_stay21_per_day": 79.8,
+   "dta_12h_per_month": 308.0
+  }
+ },
+ "mar26_four_hour_all": 0.776,
+ "latest_month": "Oct 2026",
+ "oct26_four_hour_all": 0.7617,
+ "oct25_four_hour_all": 0.7646,
+ "oct26_four_hour_t1": 0.6147,
+ "best_month": "2025-11",
+ "best_month_value": 0.7801,
+ "worst_month": "2025-01",
+ "worst_month_value": 0.6299,
+ "gap_to_82": 0.0557,
+ "t1_4h_by_site_fy2627": {
+  "LFH": 0.5859,
+  "TGH": 0.6569
+ },
+ "four_hour_by_dept_fy2627": {
+  "FCH-UTC": 0.9742,
+  "LFH-ED": 0.5859,
+  "LFH-UTC": 0.9949,
+  "TGH-ED": 0.6569,
+  "TGH-UTC": 0.952
+ },
+ "worst_arrival_hour": 20,
+ "worst_arrival_hour_value": 0.5889,
+ "best_arrival_hour": 5,
+ "best_arrival_hour_value": 0.7109,
+ "t1_4h_by_age_fy2627": {
+  "0-17": 0.7026,
+  "18-39": 0.6985,
+  "40-64": 0.6554,
+  "65-79": 0.5126,
+  "80+": 0.4375
+ },
+ "t1_12h_share_admitted_fy2627": 0.2486,
+ "t1_12h_admitted_share_of_breaches": 0.6706,
+ "lwbs_t1_fy2627": 0.0181,
+ "amb_share_t1": 0.2892,
+ "admission_rate_t1": 0.2002,
+ "handover_mean_by_site_fy2627": {
+  "LFH": 35.1,
+  "TGH": 28.8
+ },
+ "handover_peak_hour": 11,
+ "over60_pre_r2r": 0.1344,
+ "over60_post_r2r": 0.1211,
+ "hub": {
+  "before": {
+   "nctr_per_day": 130.4,
+   "nctr_share": 0.1483,
+   "occupancy": 0.9462,
+   "delay_bed_days_per_month": 4098.0,
+   "mean_delay_delayed": 3.5,
+   "share_delayed": 0.2571,
+   "before_noon": 0.2581,
+   "weekend_ratio": 0.6629,
+   "nel_mean_los": 6.44,
+   "nel_los_excl_zero": 8.04,
+   "four_hour_all": 0.7132,
+   "four_hour_t1": 0.5486,
+   "twelve_hour_t1": 0.1032,
+   "escalation_beds_per_day": 19.3
+  },
+  "after": {
+   "nctr_per_day": 103.4,
+   "nctr_share": 0.1225,
+   "occupancy": 0.9302,
+   "delay_bed_days_per_month": 3352.0,
+   "mean_delay_delayed": 3.2,
+   "share_delayed": 0.2299,
+   "before_noon": 0.3361,
+   "weekend_ratio": 0.7812,
+   "nel_mean_los": 6.15,
+   "nel_los_excl_zero": 7.76,
+   "four_hour_all": 0.7587,
+   "four_hour_t1": 0.6165,
+   "twelve_hour_t1": 0.0787,
+   "escalation_beds_per_day": 10.5
+  }
+ },
+ "occupancy_by_site_fy2627": {
+  "LFH": 0.9372,
+  "TGH": 0.9173
+ },
+ "months_over_92": 27,
+ "months_total": 31,
+ "peak_occupancy_month": "2025-02",
+ "peak_occupancy_value": 0.9958,
+ "electives_cancelled_bed_pressure": 1973,
+ "electives_cancelled_winter2425": 468,
+ "path_delay_mean_fy2627": {
+  "P0 home (no new support)": 1.3,
+  "P1 home with support": 3.7,
+  "P2 rehab / community bed": 6.8,
+  "P3 care home": 10.8
+ },
+ "path_share_of_delay_days_fy2627": {
+  "Died in hospital": 0.0,
+  "P0 home (no new support)": 0.2739,
+  "P1 home with support": 0.2092,
+  "P2 rehab / community bed": 0.2583,
+  "P3 care home": 0.2586
+ },
+ "longest_los_specialty": "Care of Older People",
+ "longest_los_value": 11.2,
+ "readmit_30d": 0.1239,
+ "drd_completeness": 0.9937,
+ "rtt": {
+  "latest_list": 61460,
+  "latest_18w": 0.6503,
+  "mar26_18w": 0.62,
+  "apr24_18w": 0.5592,
+  "latest_52w": 705,
+  "latest_52w_share": 0.0115,
+  "latest_65w": 54,
+  "apr24_52w": 1685
+ },
+ "rtt_worst_specialty": "Trauma & Orthopaedics",
+ "rtt_worst_value": 0.5832,
+ "core20_att_rate": 948.0,
+ "other_att_rate": 712.0,
+ "highest_rate_neighbourhood": "Oakhurst",
+ "model": {
+  "LFH": {
+   "t1_4h": [
+    5.3345,
+    -5.5294,
+    0.1507,
+    0.019
+   ],
+   "t1_12h": [
+    -14.0477,
+    12.4729,
+    -0.077,
+    -0.0053
+   ],
+   "hand_lost": [
+    -9.9913,
+    13.9086,
+    -0.1009,
+    0.0175
+   ]
+  },
+  "TGH": {
+   "t1_4h": [
+    6.3136,
+    -6.3634,
+    0.1684,
+    -0.0016
+   ],
+   "t1_12h": [
+    -14.8826,
+    13.2301,
+    -0.0772,
+    0.011
+   ],
+   "hand_lost": [
+    -9.6825,
+    13.5129,
+    -0.1156,
+    -0.0239
+   ]
+  }
+ },
+ "t1_4h_pts_per_occ_pt": -0.015,
+ "whatif": {
+  "0": {
+   "four_hour_all": 0.7643,
+   "four_hour_t1": 0.6293,
+   "twelve_hour_t1": 0.0697,
+   "occupancy": 0.925,
+   "handover_hours_lost_per_month": 1187.0
+  },
+  "10": {
+   "four_hour_all": 0.7736,
+   "four_hour_t1": 0.6448,
+   "twelve_hour_t1": 0.0609,
+   "occupancy": 0.9137,
+   "handover_hours_lost_per_month": 1016.0
+  },
+  "20": {
+   "four_hour_all": 0.7828,
+   "four_hour_t1": 0.6599,
+   "twelve_hour_t1": 0.0532,
+   "occupancy": 0.9024,
+   "handover_hours_lost_per_month": 870.0
+  },
+  "30": {
+   "four_hour_all": 0.7917,
+   "four_hour_t1": 0.6747,
+   "twelve_hour_t1": 0.0464,
+   "occupancy": 0.8911,
+   "handover_hours_lost_per_month": 745.0
+  },
+  "40": {
+   "four_hour_all": 0.8005,
+   "four_hour_t1": 0.6892,
+   "twelve_hour_t1": 0.0406,
+   "occupancy": 0.8798,
+   "handover_hours_lost_per_month": 641.0
+  },
+  "50": {
+   "four_hour_all": 0.809,
+   "four_hour_t1": 0.7033,
+   "twelve_hour_t1": 0.0353,
+   "occupancy": 0.8685,
+   "handover_hours_lost_per_month": 549.0
+  },
+  "60": {
+   "four_hour_all": 0.8172,
+   "four_hour_t1": 0.717,
+   "twelve_hour_t1": 0.0307,
+   "occupancy": 0.8572,
+   "handover_hours_lost_per_month": 470.0
+  },
+  "70": {
+   "four_hour_all": 0.8251,
+   "four_hour_t1": 0.73,
+   "twelve_hour_t1": 0.0268,
+   "occupancy": 0.8462,
+   "handover_hours_lost_per_month": 403.0
+  },
+  "80": {
+   "four_hour_all": 0.8319,
+   "four_hour_t1": 0.7413,
+   "twelve_hour_t1": 0.0237,
+   "occupancy": 0.8364,
+   "handover_hours_lost_per_month": 352.0
+  },
+  "90": {
+   "four_hour_all": 0.8366,
+   "four_hour_t1": 0.7491,
+   "twelve_hour_t1": 0.0217,
+   "occupancy": 0.8296,
+   "handover_hours_lost_per_month": 320.0
+  },
+  "100": {
+   "four_hour_all": 0.8395,
+   "four_hour_t1": 0.7539,
+   "twelve_hour_t1": 0.0207,
+   "occupancy": 0.8251,
+   "handover_hours_lost_per_month": 303.0
+  },
+  "110": {
+   "four_hour_all": 0.8415,
+   "four_hour_t1": 0.7572,
+   "twelve_hour_t1": 0.02,
+   "occupancy": 0.8221,
+   "handover_hours_lost_per_month": 293.0
+  },
+  "120": {
+   "four_hour_all": 0.8429,
+   "four_hour_t1": 0.7595,
+   "twelve_hour_t1": 0.0197,
+   "occupancy": 0.82,
+   "handover_hours_lost_per_month": 287.0
+  }
+ },
+ "beds_for_92": 10,
+ "calibration": [
+  {
+   "metric": "4-hour, all types (Oct 2026)",
+   "trust": 0.7617,
+   "england": 0.74,
+   "source": "A&E Attendances & Emergency Admissions, Oct 2026: 74.0%"
+  },
+  {
+   "metric": "4-hour, Type 1 (Oct 2026)",
+   "trust": 0.6147,
+   "england": 0.601,
+   "source": "Same publication: 60.1%"
+  },
+  {
+   "metric": "Admitted from Type 1/2 (share)",
+   "trust": 0.2002,
+   "england": 0.188,
+   "source": "ECDS Oct 2026: 18.8% admitted"
+  },
+  {
+   "metric": "12 hours from arrival, Type 1 (FY26/27 YTD)",
+   "trust": 0.0697,
+   "england": 0.107,
+   "source": "ECDS Oct 2026: 10.7% of Type 1 & 2"
+  },
+  {
+   "metric": "Admitted within 4 h, Type 1 (FY26/27 YTD)",
+   "trust": 0.2922,
+   "england": 0.289,
+   "source": "ECDS Oct 2026: 28.9%"
+  },
+  {
+   "metric": "Non-admitted within 4 h, Type 1 (FY26/27 YTD)",
+   "trust": 0.7073,
+   "england": 0.663,
+   "source": "ECDS Oct 2026: 66.3%"
+  },
+  {
+   "metric": "Mean ambulance handover, min (FY26/27 YTD)",
+   "trust": 31.2,
+   "england": 32.2,
+   "source": "AQI Oct 2026: 32:11 mean"
+  },
+  {
+   "metric": "G&A occupancy (FY26/27 YTD)",
+   "trust": 0.925,
+   "england": 0.909,
+   "source": "KH03 Q1 2026/27: 90.9%"
+  },
+  {
+   "metric": "NCTR share of occupied beds (FY26/27 YTD)",
+   "trust": 0.1164,
+   "england": 0.13,
+   "source": "Discharge sitrep Sep 2026: ~13,647 / ~103k beds"
+  },
+  {
+   "metric": "RTT within 18 weeks (latest)",
+   "trust": 0.6503,
+   "england": 0.658,
+   "source": "RTT Sep 2026: 65.8%"
+  },
+  {
+   "metric": "RTT over 52 weeks, share (latest)",
+   "trust": 0.0115,
+   "england": 0.0157,
+   "source": "RTT Sep 2026: 116,353 of 7.4m"
+  }
+ ]
+}

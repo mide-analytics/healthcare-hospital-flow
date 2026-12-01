@@ -1,0 +1,6 @@
+age_band,age_order,age_group
+0-17,1,Children (0-17)
+18-39,2,Adults (18-64)
+40-64,3,Adults (18-64)
+65-79,4,Older people (65+)
+80+,5,Older people (65+)
